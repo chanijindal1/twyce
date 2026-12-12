@@ -15,6 +15,7 @@ export type Store = {
   website?: string | null;
   sources?: string[];
   recurring?: string | null;
+  verify?: string | null;
 };
 
 export type City = {

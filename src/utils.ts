@@ -48,4 +48,5 @@ export const routeUrl = (stops: Store[]) => {
   return `https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=${dest}${way ? `&waypoints=${encodeURIComponent(way)}` : ''}`;
 };
 
-export const priceLabel = (p?: number | null) => (p ? '$'.repeat(Math.max(1, Math.min(3, p))) : '');
+export const priceLabel = (p?: number | null, city?: string) =>
+  p ? (city === 'la' ? '$' : '€').repeat(Math.max(1, Math.min(3, p))) : '';

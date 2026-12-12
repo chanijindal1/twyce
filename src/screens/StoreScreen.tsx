@@ -31,8 +31,9 @@ export default function StoreScreen({ route }: any) {
         <Row icon="location-outline" text={[store.address, store.neighborhood].filter(Boolean).join(', ')} />
         <Row icon="calendar-outline" text={store.recurring} />
         <Row icon="time-outline" text={store.hours ? `${store.hours} (check before you go)` : 'Hours not confirmed yet, check before you go'} />
-        <Row icon="cash-outline" text={store.price ? `Prices: ${priceLabel(store.price)}` : null} />
+        <Row icon="cash-outline" text={store.price ? `Prices: ${priceLabel(store.price, store.city)}` : null} />
         <Row icon="pricetags-outline" text={store.tags?.length ? store.tags.join(', ') : null} />
+        <Row icon="alert-circle-outline" text={store.verify ? `Heads up: ${store.verify}` : null} />
       </View>
       <View style={{ gap: 10 }}>
         <Button label="Directions" icon="navigate-outline" onPress={() => openDirections(store)} />

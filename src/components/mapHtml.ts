@@ -1,12 +1,13 @@
 import { Store } from '../data/types';
 import { typeOf } from '../theme';
+import { LEAFLET_CSS, LEAFLET_JS } from './leafletAssets';
 
 // Leaflet + free CARTO light basemap (OpenStreetMap data). No API key needed.
 export function mapHtml(stores: Store[], center: [number, number], zoom: number) {
   const pts = stores.map((s) => ({ id: s.id, n: s.name, t: typeOf(s.type).label, c: typeOf(s.type).color, a: s.lat, o: s.lng }));
   return `<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>${LEAFLET_CSS}</style>
+<script>${LEAFLET_JS.replace(/<\/script>/gi, '<\\/script>')}</script>
 <style>html,body,#m{margin:0;height:100%;font-family:-apple-system,system-ui,sans-serif}
 .leaflet-popup-content{margin:10px 12px}.pn{font-weight:600;font-size:14px;color:#2F3A2E}.pt{font-size:12px;color:#6B7468;margin:2px 0 6px}
 .pb{background:#7E9C78;color:#fff;border:0;border-radius:8px;padding:6px 10px;font-weight:600;font-size:13px}</style></head>

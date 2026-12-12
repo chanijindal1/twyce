@@ -54,7 +54,7 @@ export function StoreCard({ store, onPress, style }: { store: Store; onPress: ()
       <View style={{ flex: 1 }}>
         <Text style={styles.cardTitle} numberOfLines={1}>{store.name}</Text>
         <Text style={styles.cardMeta} numberOfLines={1}>
-          {[t.label, store.neighborhood, priceLabel(store.price)].filter(Boolean).join(' · ')}
+          {[t.label, store.neighborhood, priceLabel(store.price, store.city)].filter(Boolean).join(' · ')}
         </Text>
         {store.why ? <Text style={styles.cardWhy} numberOfLines={2}>{store.why}</Text> : null}
         {store.recurring ? <Text style={styles.cardWhen}>{store.recurring}</Text> : null}

@@ -1,1 +1,1138 @@
-[]
+[
+ {
+  "name": "Episode Nine Streets",
+  "type": "vintage",
+  "neighborhood": "Nine Streets",
+  "address": "Berenstraat 1, 1016 EZ Amsterdam",
+  "lat": 52.370323,
+  "lng": 4.8843,
+  "price": 2,
+  "hours": "Daily, Sun from 12:00",
+  "tags": [
+   "chain",
+   "denim",
+   "jackets"
+  ],
+  "why": "Big, well-sorted vintage chain store in the prettiest shopping streets.",
+  "instagram": null,
+  "website": "https://www.episode.eu",
+  "sources": [
+   "Amsterdam Tourism 2026",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-001",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Episode Waterlooplein",
+  "type": "vintage",
+  "neighborhood": "Centrum (Waterlooplein)",
+  "address": "Waterlooplein 1, 1011 NV Amsterdam",
+  "lat": 52.369186,
+  "lng": 4.900905,
+  "price": 2,
+  "hours": "Mon-Sat 10-18, Sun 12-18",
+  "tags": [
+   "chain",
+   "cargos",
+   "cowboy boots"
+  ],
+  "why": "Trendy, curated picks; pair it with the daily market outside.",
+  "instagram": null,
+  "website": "https://www.episode.eu",
+  "sources": [
+   "iamsterdam thrift summer",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-002",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Episode Spiegelstraat",
+  "type": "vintage",
+  "neighborhood": "Centrum (Spiegel Quarter)",
+  "address": "Nieuwe Spiegelstraat 61, 1017 DD Amsterdam",
+  "lat": 52.36364,
+  "lng": 4.888971,
+  "price": 2,
+  "hours": "Daily, Sun from 12:00",
+  "tags": [
+   "chain"
+  ],
+  "why": "Third central Episode, handy near the Rijksmuseum.",
+  "instagram": null,
+  "website": "https://www.episode.eu",
+  "sources": [
+   "Amsterdam Tourism 2026",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-003",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Bij Ons Vintage",
+  "type": "vintage",
+  "neighborhood": "Nine Streets",
+  "address": "Reestraat 13, 1016 DM Amsterdam",
+  "lat": 52.372311,
+  "lng": 4.884007,
+  "price": 3,
+  "hours": "Most days 11-18",
+  "tags": [
+   "curated",
+   "coats",
+   "designer"
+  ],
+  "why": "Hand-picked silk blouses, coats and statement jackets.",
+  "instagram": null,
+  "website": "http://www.bijons-vintage.nl",
+  "sources": [
+   "Amsterdam Tourism 2026",
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/",
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Guides disagree on the street (Wolvenstraat vs Reestraat); map data says Reestraat 13 and a second shop at Nieuwezijds Voorburgwal 150.",
+  "id": "ams-004",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Laura Dols",
+  "type": "vintage",
+  "neighborhood": "Nine Streets",
+  "address": "Wolvenstraat 7, 1016 EM Amsterdam",
+  "lat": 52.370285,
+  "lng": 4.886136,
+  "price": 3,
+  "hours": "Most days 11-18",
+  "tags": [
+   "eveningwear",
+   "bridal",
+   "1920s-1970s"
+  ],
+  "why": "Dreamy 1920s-70s dresses and gowns.",
+  "instagram": null,
+  "website": "http://www.lauradols.nl/",
+  "sources": [
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-005",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Zipper",
+  "type": "vintage",
+  "neighborhood": "Nine Streets",
+  "address": "Huidenstraat 7, 1016 ER Amsterdam",
+  "lat": 52.368748,
+  "lng": 4.885986,
+  "price": 2,
+  "hours": "Most days 11-18",
+  "tags": [
+   "denim",
+   "western",
+   "70s"
+  ],
+  "why": "Long-running vintage spot for jeans, leather and western shirts.",
+  "instagram": null,
+  "website": "http://www.zippervintageclothing.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in map data only this round; second shop listed at Haarlemmerstraat 8.",
+  "id": "ams-006",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Time Machine",
+  "type": "vintage",
+  "neighborhood": "Centrum (Red Light District)",
+  "address": "Nieuwe Hoogstraat 5A, 1011 HC Amsterdam",
+  "lat": 52.370914,
+  "lng": 4.899418,
+  "price": 2,
+  "hours": "Most days 11-18",
+  "tags": [
+   "since 1969",
+   "leather bags",
+   "denim"
+  ],
+  "why": "Classic since 1969: silk blouses, leather bags and denim jackets.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Amsterdam Tourism 2026",
+   "Flying Pig blog",
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/",
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "One guide says Sint Pieterspoortsteeg; map data says Nieuwe Hoogstraat 5A.",
+  "id": "ams-007",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Mood Indigo",
+  "type": "vintage",
+  "neighborhood": "Centrum (Nieuwmarkt)",
+  "address": "Nieuwe Hoogstraat 8, 1011 HE Amsterdam",
+  "lat": 52.370731,
+  "lng": 4.899372,
+  "price": 2,
+  "hours": "Most days 11-18",
+  "tags": [
+   "denim",
+   "Levi's",
+   "Americana"
+  ],
+  "why": "Two floors of vintage denim, shearling and cowboy boots.",
+  "instagram": null,
+  "website": "http://www.moodindigo.nl/",
+  "sources": [
+   "Amsterdam Tourism 2026",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-008",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Bis!",
+  "type": "vintage",
+  "neighborhood": "Centrum (Nieuwmarkt)",
+  "address": "Sint Antoniesbreestraat 25A, 1011 HB Amsterdam",
+  "lat": 52.370949,
+  "lng": 4.900718,
+  "price": 2,
+  "hours": "Mon 12-18, Tue-Sat 11-18, Sun 13-17",
+  "tags": [
+   "military",
+   "workwear",
+   "army surplus"
+  ],
+  "why": "Army and navy classics and utility wear; three shops on one street.",
+  "instagram": null,
+  "website": "https://bis-vintage.nl",
+  "sources": [
+   "iamsterdam thrift summer",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-009",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Marbles Vintage De Pijp",
+  "type": "vintage",
+  "neighborhood": "De Pijp",
+  "address": "Ferdinand Bolstraat 28, 1072 LK Amsterdam",
+  "lat": 52.356583,
+  "lng": 4.890453,
+  "price": 2,
+  "hours": "Daily 11-19",
+  "tags": [
+   "90s",
+   "streetwear",
+   "Dickies",
+   "knitwear"
+  ],
+  "why": "90s and 2000s streetwear upstairs, wool jumpers downstairs.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "iamsterdam thrift summer",
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-010",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Marbles Vintage Jordaan",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Eerste Looiersdwarsstraat 6, 1016 VM Amsterdam",
+  "lat": 52.369255,
+  "lng": 4.880767,
+  "price": 2,
+  "hours": "Daily 11-19",
+  "tags": [
+   "90s",
+   "sportswear"
+  ],
+  "why": "Smaller Marbles in the Jordaan lanes.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-011",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Kilo Shop Waterlooplein",
+  "type": "thrift",
+  "neighborhood": "Centrum (Waterlooplein)",
+  "address": "Jodenbreestraat 158, 1011 NS Amsterdam",
+  "lat": 52.368561,
+  "lng": 4.903035,
+  "price": 1,
+  "hours": "Mon-Sat 10-19, Sun 11-18",
+  "tags": [
+   "kilo sale",
+   "band tees",
+   "boots"
+  ],
+  "why": "Pay by weight; color-coded tags, band tees and cheap Dr Martens.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "iamsterdam thrift summer",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-012",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Kilo Shop De Pijp",
+  "type": "thrift",
+  "neighborhood": "De Pijp",
+  "address": "Albert Cuypstraat 100, 1072 Amsterdam",
+  "lat": 52.355103,
+  "lng": 4.89155,
+  "price": 1,
+  "hours": "Daily, check before going",
+  "tags": [
+   "kilo sale"
+  ],
+  "why": "Pay-by-weight shop right on the Albert Cuyp market street.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Flying Pig blog",
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/",
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Address from map data; guides only say De Pijp.",
+  "id": "ams-013",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Wini Vintage",
+  "type": "vintage",
+  "neighborhood": "Haarlemmerbuurt",
+  "address": "Haarlemmerstraat 29, 1013 EJ Amsterdam",
+  "lat": 52.379505,
+  "lng": 4.893516,
+  "price": 3,
+  "hours": "Most days 11-18",
+  "tags": [
+   "designer",
+   "handbags"
+  ],
+  "why": "Designer and high-street vintage, strong on bags.",
+  "instagram": null,
+  "website": "http://www.winivintage.nl/",
+  "sources": [
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-014",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Rumors Vintage & Design",
+  "type": "vintage",
+  "neighborhood": "Haarlemmerbuurt",
+  "address": "Haarlemmerstraat 99, 1013 EM Amsterdam",
+  "lat": 52.380638,
+  "lng": 4.890711,
+  "price": 2,
+  "hours": "Most days 11-18",
+  "tags": [
+   "70s",
+   "platform boots",
+   "trench coats"
+  ],
+  "why": "Platform boots, psychedelic shirts and Burberry trenches near Centraal.",
+  "instagram": "rumorsvintage",
+  "website": null,
+  "sources": [
+   "Soho House notes",
+   "Flying Pig blog"
+  ],
+  "source_links": [
+   "https://www.sohohouse.com/en-us/house-notes/best-vintage-shops-in-amsterdam",
+   "https://www.flyingpig.nl/travel-blog/best-thrift-shops-and-vintage-stores-in-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-015",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "I Love Vintage",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Prinsengracht 201, 1015 DT Amsterdam",
+  "lat": 52.377373,
+  "lng": 4.886001,
+  "price": 3,
+  "hours": "Most days 11-18",
+  "tags": [
+   "1920s-1980s",
+   "dresses"
+  ],
+  "why": "Women's dresses and gowns from the 20s to the 80s on the canal.",
+  "instagram": null,
+  "website": "http://www.ilovevintage.com",
+  "sources": [
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-016",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "BOAS",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Prinsengracht 154, 1016 HA Amsterdam",
+  "lat": 52.375053,
+  "lng": 4.883021,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "upcycled jeans",
+   "charity"
+  ],
+  "why": "Upcycled Levi's and Wrangler; most profit goes to charity.",
+  "instagram": null,
+  "website": "https://linktr.ee/boas.good",
+  "sources": [
+   "COSH men 2026",
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-017",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Tailors of Amsterdam",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Elandsgracht 41, 1016 TN Amsterdam",
+  "lat": 52.369568,
+  "lng": 4.881045,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "blazers",
+   "repairs"
+  ],
+  "why": "Quality vintage blazers plus on-site repairs and alterations.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "COSH men 2026",
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-018",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "FIGO Vintage",
+  "type": "vintage",
+  "neighborhood": "Noord",
+  "address": "Asterweg 38, 1031 HP Amsterdam",
+  "lat": 52.393223,
+  "lng": 4.902971,
+  "price": 2,
+  "hours": "Thu-Sun 11-18",
+  "tags": [
+   "warehouse",
+   "1000 m2",
+   "boots",
+   "Italian brands"
+  ],
+  "why": "Huge warehouse of vintage in an old factory; known for leather boots.",
+  "instagram": "figovintage",
+  "website": "https://figovintage.com/",
+  "sources": [
+   "iamsterdam thrift summer",
+   "COSH men 2026"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-019",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Indianaweg De Pijp",
+  "type": "vintage",
+  "neighborhood": "De Pijp",
+  "address": "Eerste Jan Steenstraat 81H, 1072 NE Amsterdam",
+  "lat": 52.354069,
+  "lng": 4.89013,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "70s",
+   "80s",
+   "homewares",
+   "kimonos"
+  ],
+  "why": "Boho 70s/80s dresses, knitwear and rare homewares.",
+  "instagram": null,
+  "website": "https://indianaweg10.com",
+  "sources": [
+   "Soho House notes",
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://www.sohohouse.com/en-us/house-notes/best-vintage-shops-in-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-020",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Indianaweg West",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "Kinkerstraat 104, 1053 EC Amsterdam",
+  "lat": 52.367065,
+  "lng": 4.871365,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "70s",
+   "80s"
+  ],
+  "why": "Second Indianaweg on busy Kinkerstraat.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "COSH women 2024",
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam",
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-021",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Vintage Jungle",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "Witte de Withstraat 114, 1057 ZH Amsterdam",
+  "lat": 52.369389,
+  "lng": 4.859353,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "folklore",
+   "block print",
+   "60s-80s coats"
+  ],
+  "why": "Folklore pieces and 60s-80s outerwear off the tourist path.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-022",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "SuperMercator",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "Mercatorplein 3H, 1057 BX Amsterdam",
+  "lat": 52.368958,
+  "lng": 4.851287,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "bar",
+   "events",
+   "jam sessions"
+  ],
+  "why": "Vintage shop with couches, drinks and Wednesday jam sessions.",
+  "instagram": null,
+  "website": "http://www.supermercator.nl/",
+  "sources": [
+   "iamsterdam thrift stores"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/thrift-stores"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-023",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "CrapSalon",
+  "type": "vintage",
+  "neighborhood": "Westerpark",
+  "address": "Van der Hoopstraat 39, 1051 VB Amsterdam",
+  "lat": 52.384354,
+  "lng": 4.874147,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "70s",
+   "furniture",
+   "hair salon"
+  ],
+  "why": "70s clothes and furniture, plus haircuts booked by Instagram DM.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "iamsterdam thrift stores"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/thrift-stores"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-024",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "De Ruilhoek",
+  "type": "consignment",
+  "neighborhood": "Rivierenbuurt",
+  "address": "Maasstraat 146, 1079 BK Amsterdam",
+  "lat": 52.342682,
+  "lng": 4.896778,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "designer",
+   "sneakers",
+   "since the 1970s"
+  ],
+  "why": "Designer and brand pieces at about a third of new price.",
+  "instagram": null,
+  "website": "http://www.deruilhoek.nl",
+  "sources": [
+   "Soho House notes",
+   "COSH men 2026"
+  ],
+  "source_links": [
+   "https://www.sohohouse.com/en-us/house-notes/best-vintage-shops-in-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-025",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "The SwapShop",
+  "type": "swap",
+  "neighborhood": "Haarlemmerbuurt",
+  "address": "Haarlemmerdijk 89, 1013 KC Amsterdam",
+  "lat": 52.38287,
+  "lng": 4.886648,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "swap points"
+  ],
+  "why": "Trade clothes you are done with for swap points.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "iamsterdam thrift stores",
+   "COSH men 2026"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/thrift-stores",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-026",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Modestraat",
+  "type": "swap",
+  "neighborhood": "Noord",
+  "address": "Buikslotermeerplein 15, 1025 ES Amsterdam",
+  "lat": 52.399746,
+  "lng": 4.935615,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "swap",
+   "workshops",
+   "kids"
+  ],
+  "why": "Swap boutique and secondhand rails from a few euros, plus workshops.",
+  "instagram": null,
+  "website": "http://www.modestraat.org/",
+  "sources": [
+   "COSH men 2026",
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-027",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "De Buurtkringloop",
+  "type": "charity",
+  "neighborhood": "Indische Buurt (Oost)",
+  "address": "Insulindeweg 1, 1094 NW Amsterdam",
+  "lat": 52.361401,
+  "lng": 4.932361,
+  "price": 1,
+  "hours": "Tue-Sat 11-18, Sun 12-18",
+  "tags": [
+   "volunteer run",
+   "50 cent bins",
+   "designer rack"
+  ],
+  "why": "Nonprofit thrift with 50-cent bins; favorites rack restocked Thursday mornings.",
+  "instagram": "debuurtkringloop",
+  "website": "http://www.debuurtkringloop.nl/",
+  "sources": [
+   "iamsterdam thrift summer",
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.bartsboekje.com/en/kringloopwinkels-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-028",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Kringloop West",
+  "type": "thrift",
+  "neighborhood": "Oud-West",
+  "address": "Tweede Hugo de Grootstraat 70H, 1052 LG Amsterdam",
+  "lat": 52.375309,
+  "lng": 4.870638,
+  "price": 1,
+  "hours": "Daily 10-18",
+  "tags": [
+   "furniture",
+   "bikes",
+   "swaps",
+   "repairs"
+  ],
+  "why": "Neat, color-sorted thrift department store at thrift prices.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "iamsterdam thrift summer",
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.bartsboekje.com/en/kringloopwinkels-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-029",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "RataPlan Generatorstraat",
+  "type": "thrift",
+  "neighborhood": "Westpoort",
+  "address": "Generatorstraat 10, 1014 AT Amsterdam",
+  "lat": 52.394638,
+  "lng": 4.851401,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "furniture",
+   "books",
+   "mega sales",
+   "coffee"
+  ],
+  "why": "Big cluttered thrift warehouse with a coffee corner; frequent mega sales.",
+  "instagram": null,
+  "website": "https://rataplan.nl",
+  "sources": [
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://www.bartsboekje.com/en/kringloopwinkels-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-030",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Kringloop De Lokatie Oost",
+  "type": "thrift",
+  "neighborhood": "Oost",
+  "address": "Eerste Oosterparkstraat 236, 1091 HM Amsterdam",
+  "lat": 52.357719,
+  "lng": 4.916775,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "furniture",
+   "books"
+  ],
+  "why": "Low-priced thrift for clothes, furniture and books.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "COSH men 2026",
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-031",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Kringloop De Lokatie Noord",
+  "type": "thrift",
+  "neighborhood": "Noord",
+  "address": "Distelweg 85, 1031 HD Amsterdam",
+  "lat": 52.392796,
+  "lng": 4.904738,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "furniture"
+  ],
+  "why": "Big Noord branch, a short walk from FIGO Vintage.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "COSH men 2026"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-032",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Kringloop Muna",
+  "type": "thrift",
+  "neighborhood": "Nieuw-West",
+  "address": "Derkinderenstraat 44, 1062 BJ Amsterdam",
+  "lat": 52.359821,
+  "lng": 4.84093,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "coffee",
+   "community"
+  ],
+  "why": "Community thrift with cheap coffee in a former school.",
+  "instagram": null,
+  "website": "https://www.kringloopmuna.nl/",
+  "sources": [
+   "Bart's Boekje",
+   "iamsterdam thrift stores"
+  ],
+  "source_links": [
+   "https://www.bartsboekje.com/en/kringloopwinkels-amsterdam/",
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/thrift-stores"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-033",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "ReShare Store West",
+  "type": "charity",
+  "neighborhood": "Oud-West",
+  "address": "Bilderdijkstraat 183, 1053 KR Amsterdam",
+  "lat": 52.366875,
+  "lng": 4.872822,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "from 2 euros"
+  ],
+  "why": "Charity-run secondhand with pieces from 2 euros.",
+  "instagram": null,
+  "website": "https://www.reshare.nl/store/reshare-store-amsterdam",
+  "sources": [
+   "COSH men 2026",
+   "COSH women 2024"
+  ],
+  "source_links": [
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-men-amsterdam",
+   "https://cosh.eco/en/articles/second-hand-vintage-shopping-for-women-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "ams-034",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Waterlooplein Market",
+  "type": "flea",
+  "neighborhood": "Centrum (Waterlooplein)",
+  "address": "Waterlooplein, 1011 Amsterdam",
+  "lat": 52.368252,
+  "lng": 4.901931,
+  "price": 1,
+  "hours": "Mon-Sat 9:30-18:00",
+  "tags": [
+   "daily",
+   "bikes",
+   "antiques",
+   "clothes"
+  ],
+  "why": "The daily flea market: clothes, bikes, lamps and curios.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "iamsterdam thrift summer",
+   "IamExpat flea markets"
+  ],
+  "source_links": [
+   "https://www.iamsterdam.com/en/see-and-do/shopping-and-markets/where-to-thrift-in-amsterdam-this-summer",
+   "https://www.iamexpat.nl/lifestyle/lifestyle-news/amsterdams-best-flea-markets"
+  ],
+  "recurring": "Mon-Sat 9:30-18:00",
+  "verify": null,
+  "id": "ams-035",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Noordermarkt",
+  "type": "flea",
+  "neighborhood": "Jordaan",
+  "address": "Noordermarkt, 1015 Amsterdam",
+  "lat": 52.379425,
+  "lng": 4.886764,
+  "price": 2,
+  "hours": "Sat 9-16; Mon morning textile/flea market",
+  "tags": [
+   "antiques",
+   "vinyl",
+   "farmers market"
+  ],
+  "why": "Saturday antiques, glassware and vinyl beside the organic market.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Amsterdam Tourism 2026",
+   "IamExpat flea markets"
+  ],
+  "source_links": [
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/",
+   "https://www.iamexpat.nl/lifestyle/lifestyle-news/amsterdams-best-flea-markets"
+  ],
+  "recurring": "Saturdays 9-16 and Monday mornings",
+  "verify": null,
+  "id": "ams-036",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Lindengracht Market",
+  "type": "market",
+  "neighborhood": "Jordaan",
+  "address": "Lindengracht, 1015 Amsterdam",
+  "lat": 52.380539,
+  "lng": 4.886574,
+  "price": 1,
+  "hours": "Sat from 9:00",
+  "tags": [
+   "230 stalls",
+   "vintage clothes",
+   "food"
+  ],
+  "why": "Long Saturday street market with vintage rails among the food stalls.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "IamExpat flea markets"
+  ],
+  "source_links": [
+   "https://www.iamexpat.nl/lifestyle/lifestyle-news/amsterdams-best-flea-markets"
+  ],
+  "recurring": "Saturdays from 9:00",
+  "verify": null,
+  "id": "ams-037",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Spui Book Market",
+  "type": "market",
+  "neighborhood": "Centrum (Spui)",
+  "address": "Spui, 1012 Amsterdam",
+  "lat": 52.368622,
+  "lng": 4.890187,
+  "price": 2,
+  "hours": "Fri 10-18",
+  "tags": [
+   "books",
+   "maps",
+   "prints"
+  ],
+  "why": "Secondhand books, old maps and prints every Friday.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "IamExpat flea markets"
+  ],
+  "source_links": [
+   "https://www.iamexpat.nl/lifestyle/lifestyle-news/amsterdams-best-flea-markets"
+  ],
+  "recurring": "Fridays 10-18",
+  "verify": null,
+  "id": "ams-038",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "IJ-Hallen",
+  "type": "flea",
+  "neighborhood": "Noord (NDSM)",
+  "address": "NDSM-Plein 1, 1033 WC Amsterdam",
+  "lat": 52.401909,
+  "lng": 4.893651,
+  "price": 1,
+  "hours": "09:00-16:30 on market weekends; entry 6.50 euros",
+  "tags": [
+   "750 stalls",
+   "furniture",
+   "monthly"
+  ],
+  "why": "Europe's biggest flea market; free ferry from Centraal, bring cash.",
+  "instagram": null,
+  "website": "https://ijhallen.nl/en/",
+  "sources": [
+   "IJ-Hallen site",
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://ijhallen.nl/en/",
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": "About monthly, Sat-Sun 9:00-16:30. Next: 12-13 Dec 2026, 9-10 Jan 2027, 23-24 Jan 2027",
+  "verify": null,
+  "id": "ams-039",
+  "city": "Amsterdam"
+ }
+]

@@ -1,1 +1,1197 @@
-[]
+[
+ {
+  "name": "Burggasse 24",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Burggasse 24/8, 1070 Vienna",
+  "lat": 48.2043,
+  "lng": 16.351976,
+  "price": 2,
+  "hours": "Mon-Fri 11-19, Sat 11-18",
+  "tags": [
+   "cafe",
+   "designer",
+   "sorted by color"
+  ],
+  "why": "Concept-store vintage with a cafe; white hangers mark designer pieces.",
+  "instagram": null,
+  "website": "https://bg24.com",
+  "sources": [
+   "Vienna Wurstelstand",
+   "wien.info Vintage Vienna",
+   "Vienna Unwrapped"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-001",
+  "city": "Vienna"
+ },
+ {
+  "name": "Bootik 54",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Neubaugasse 54, 1070 Vienna",
+  "lat": 48.202637,
+  "lng": 16.349186,
+  "price": 2,
+  "hours": "Mon-Fri 10-19, Sat 10-18",
+  "tags": [
+   "denim",
+   "Levi's",
+   "band tees"
+  ],
+  "why": "Two stores of jeans in every cut plus curiosities; busy on Saturdays.",
+  "instagram": "bootik54",
+  "website": "http://www.bootik54.com/",
+  "sources": [
+   "Vienna Wurstelstand",
+   "wien.info Vintage Vienna",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-002",
+  "city": "Vienna"
+ },
+ {
+  "name": "Bender Vintage",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Lerchenfelder Strasse 53, 1070 Vienna",
+  "lat": 48.206429,
+  "lng": 16.348339,
+  "price": 1,
+  "hours": "Tue-Fri 12-19, Sat 11-18",
+  "tags": [
+   "genderless",
+   "sorted by color",
+   "sneakers"
+  ],
+  "why": "Cheap, genderless racks sorted by color with the odd high-end find.",
+  "instagram": "bender.vintage",
+  "website": "http://bendervintage.com/",
+  "sources": [
+   "Vienna Wurstelstand",
+   "Vienna Unwrapped"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-003",
+  "city": "Vienna"
+ },
+ {
+  "name": "Purple Cave Vintage Fashion",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Neubaugasse 78, 1070 Vienna",
+  "lat": 48.204975,
+  "lng": 16.349213,
+  "price": 1,
+  "hours": "Wed-Sat 12-18",
+  "tags": [
+   "50s-70s",
+   "costumes",
+   "tea sets"
+  ],
+  "why": "Real 50s-70s vintage at bargain prices.",
+  "instagram": "purple_cave",
+  "website": null,
+  "sources": [
+   "Vienna Wurstelstand",
+   "Vienna Unwrapped"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-004",
+  "city": "Vienna"
+ },
+ {
+  "name": "Freudich Vintage Store",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Kaiserstrasse 74, 1070 Vienna",
+  "lat": 48.204647,
+  "lng": 16.340084,
+  "price": 2,
+  "hours": "Mon-Sat 12-19",
+  "tags": [
+   "cafe",
+   "knits",
+   "art shows"
+  ],
+  "why": "Curated knits and skirts with cake and coffee.",
+  "instagram": "freudich.1070",
+  "website": "http://www.freudich.at/",
+  "sources": [
+   "Vienna Wurstelstand",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-005",
+  "city": "Vienna"
+ },
+ {
+  "name": "Vintage Shop by Textile House",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Lerchenfelder Strasse 59, 1070 Vienna",
+  "lat": 48.206623,
+  "lng": 16.347586,
+  "price": 1,
+  "hours": "Mon-Fri 10-19, Sat 10-17",
+  "tags": [
+   "90s",
+   "blazers",
+   "bargains"
+  ],
+  "why": "Everyday basics and 90s pieces at bargain prices.",
+  "instagram": null,
+  "website": "https://textilehouse.at/",
+  "sources": [
+   "Vienna Wurstelstand",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": "Map data also lists branches at Paniglgasse 18-20 (4th) and Landstrasser Hauptstrasse 75-77 (3rd).",
+  "id": "vie-006",
+  "city": "Vienna"
+ },
+ {
+  "name": "Humana Neubau",
+  "type": "charity",
+  "neighborhood": "Neubau (7th)",
+  "address": "Lerchenfelder Strasse 45-47, 1070 Vienna",
+  "lat": 48.206345,
+  "lng": 16.34931,
+  "price": 1,
+  "hours": "Mon-Sat, shop hours",
+  "tags": [
+   "chain",
+   "dig for deals"
+  ],
+  "why": "Big, cheap charity racks; good vintage section if you dig.",
+  "instagram": null,
+  "website": "https://www.humana.at",
+  "sources": [
+   "Vienna Wurstelstand",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-007",
+  "city": "Vienna"
+ },
+ {
+  "name": "uppers & downers",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Burggasse 46, 1070 Vienna",
+  "lat": 48.204292,
+  "lng": 16.349682,
+  "price": 2,
+  "hours": "Mon-Fri 11-19, Sat 11-18",
+  "tags": [
+   "seasonal",
+   "curated"
+  ],
+  "why": "Carefully picked, mostly affordable stock that changes with the season.",
+  "instagram": null,
+  "website": "https://uppersanddowners.com",
+  "sources": [
+   "Vienna Wurstelstand"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/"
+  ],
+  "recurring": null,
+  "verify": "Map data marks this shop as closed; check before going.",
+  "id": "vie-008",
+  "city": "Vienna"
+ },
+ {
+  "name": "EPD Market",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Neubaugasse 67, 1070 Vienna",
+  "lat": 48.204155,
+  "lng": 16.348864,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "90s",
+   "2000s",
+   "deadstock"
+  ],
+  "why": "90s/2000s styles, designer pieces and deadstock with tags.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-009",
+  "city": "Vienna"
+ },
+ {
+  "name": "Zweitkleid7",
+  "type": "consignment",
+  "neighborhood": "Neubau (7th)",
+  "address": "Westbahnstrasse 7 (entrance Hermanngasse 13), 1070 Vienna",
+  "lat": 48.201603,
+  "lng": 16.346869,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "brands",
+   "50-70% off"
+  ],
+  "why": "Branded clothes at 50-70% below original price.",
+  "instagram": null,
+  "website": "http://www.zweitkleid7.at",
+  "sources": [
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-010",
+  "city": "Vienna"
+ },
+ {
+  "name": "Vintage Fabrik",
+  "type": "vintage",
+  "neighborhood": "Mariahilf area",
+  "address": "Mariahilfer Strasse 22, 1070 Vienna",
+  "lat": 48.200596,
+  "lng": 16.35644,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "two floors",
+   "60s-90s furniture"
+  ],
+  "why": "Two floors of retro clothes, jewelry and 60s-90s furniture.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": "Coordinates from Mariahilfer Strasse 22-24.",
+  "id": "vie-011",
+  "city": "Vienna"
+ },
+ {
+  "name": "Wolfmich",
+  "type": "vintage",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Gumpendorfer Strasse 51, 1060 Vienna",
+  "lat": 48.197899,
+  "lng": 16.355555,
+  "price": 3,
+  "hours": "Mon-Fri ~13-19, Sat 11-18",
+  "tags": [
+   "designer",
+   "80s-90s",
+   "menswear"
+  ],
+  "why": "80s/90s and big-name designer pieces with a large men's range.",
+  "instagram": null,
+  "website": "http://wolfmich.com/",
+  "sources": [
+   "Vienna Wurstelstand",
+   "wien.info Vintage Vienna",
+   "Vienna Unwrapped"
+  ],
+  "source_links": [
+   "https://viennawurstelstand.com/guide/viennas-secondhand-gems-9-thrift-stores-worth-exploring/",
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-012",
+  "city": "Vienna"
+ },
+ {
+  "name": "Polyklamott",
+  "type": "vintage",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Mollardgasse 13, 1060 Vienna",
+  "lat": 48.192719,
+  "lng": 16.352676,
+  "price": 2,
+  "hours": "Mon-Fri 12-19:30, Sat 11-18",
+  "tags": [
+   "kilo days",
+   "24h vending machine",
+   "60s-90s"
+  ],
+  "why": "Bold 60s-90s pieces, kilo days and a 24-hour vintage vending machine.",
+  "instagram": null,
+  "website": "http://www.polyklamott.at/",
+  "sources": [
+   "wien.info Vintage Vienna",
+   "Vienna Unwrapped",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-013",
+  "city": "Vienna"
+ },
+ {
+  "name": "Kleider gehen um",
+  "type": "vintage",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Webgasse 4, 1060 Vienna",
+  "lat": 48.192741,
+  "lng": 16.347998,
+  "price": 2,
+  "hours": "Mon-Fri 12-19, Sat 12-18",
+  "tags": [
+   "70s",
+   "80s",
+   "Valentino"
+  ],
+  "why": "60s-90s fashion with plenty of 80s labels.",
+  "instagram": "kleidergehenum",
+  "website": null,
+  "sources": [
+   "wien.info Vintage Vienna",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-014",
+  "city": "Vienna"
+ },
+ {
+  "name": "Ranissance Secondhand",
+  "type": "vintage",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Esterhazygasse 21, 1060 Vienna",
+  "lat": 48.196262,
+  "lng": 16.349997,
+  "price": 2,
+  "hours": "Tue-Sat 11-18",
+  "tags": [
+   "40s-60s"
+  ],
+  "why": "Everyday to extravagant 40s-60s looks.",
+  "instagram": null,
+  "website": "http://www.ranissance.at/",
+  "sources": [
+   "wien.info Vintage Vienna"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-015",
+  "city": "Vienna"
+ },
+ {
+  "name": "Designer Secondhand Vienna",
+  "type": "consignment",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Gumpendorfer Strasse 10-12, 1060 Vienna",
+  "lat": 48.20034,
+  "lng": 16.361336,
+  "price": 3,
+  "hours": "Tue-Fri 13-18, Sat 12-17",
+  "tags": [
+   "luxury",
+   "authenticated"
+  ],
+  "why": "Authenticity-checked Chanel, Vuitton and Hermes.",
+  "instagram": null,
+  "website": "https://www.designersecondhandvienna.com/",
+  "sources": [
+   "wien.info Vintage Vienna",
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-016",
+  "city": "Vienna"
+ },
+ {
+  "name": "Vintage Flo",
+  "type": "vintage",
+  "neighborhood": "Wieden (4th)",
+  "address": "Schleifmuehlgasse 15a, 1040 Vienna",
+  "lat": 48.197437,
+  "lng": 16.364941,
+  "price": 3,
+  "hours": "Mon-Fri 10-18:30, Sat 10-15:30",
+  "tags": [
+   "1920s",
+   "Art Nouveau",
+   "costume"
+  ],
+  "why": "About 5,000 pieces including 1920s dresses; costume source for film.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "wien.info Vintage Vienna",
+   "Vienna Unwrapped"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-017",
+  "city": "Vienna"
+ },
+ {
+  "name": "Minaminou",
+  "type": "consignment",
+  "neighborhood": "Wieden (4th)",
+  "address": "Schleifmuehlgasse 18, 1040 Vienna",
+  "lat": 48.197983,
+  "lng": 16.364542,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "designer",
+   "repairs",
+   "unisex"
+  ],
+  "why": "Curated designer and cheaper secondhand, with repairs.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-018",
+  "city": "Vienna"
+ },
+ {
+  "name": "Marcy Vintage",
+  "type": "vintage",
+  "neighborhood": "Wieden (4th)",
+  "address": "Gusshausstrasse 23, 1040 Vienna",
+  "lat": 48.196972,
+  "lng": 16.371172,
+  "price": 2,
+  "hours": "Mon-Fri ~11-19, Sat 9-18",
+  "tags": [
+   "themed rooms",
+   "dirndl",
+   "streetwear",
+   "social"
+  ],
+  "why": "Themed rooms from dresses to streetwear; supports social projects.",
+  "instagram": null,
+  "website": "http://www.marcy-vintage.at/",
+  "sources": [
+   "wien.info Vintage Vienna",
+   "Vienna Unwrapped"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514",
+   "https://vienna-unwrapped.com/thrift-shop-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-019",
+  "city": "Vienna"
+ },
+ {
+  "name": "Humana Wieden",
+  "type": "charity",
+  "neighborhood": "Wieden (4th)",
+  "address": "Wiedner Hauptstrasse 23-25, 1040 Vienna",
+  "lat": 48.195522,
+  "lng": 16.367258,
+  "price": 1,
+  "hours": "Mon-Sat, shop hours",
+  "tags": [
+   "chain"
+  ],
+  "why": "Charity branch a few minutes from the Naschmarkt.",
+  "instagram": null,
+  "website": "https://www.humana.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-020",
+  "city": "Vienna"
+ },
+ {
+  "name": "Carla Mittersteig",
+  "type": "charity",
+  "neighborhood": "Margareten (5th)",
+  "address": "Mittersteig 10, 1050 Vienna",
+  "lat": 48.191231,
+  "lng": 16.363125,
+  "price": 1,
+  "hours": "Mon-Sat, shop hours",
+  "tags": [
+   "Caritas",
+   "furniture",
+   "books"
+  ],
+  "why": "Big Caritas charity store for clothes, furniture and homeware.",
+  "instagram": null,
+  "website": "https://www.carla-wien.at",
+  "sources": [
+   "Leonardo Hotels flea guide",
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.leonardohotels.co.uk/blog/best-flea-markets-in-vienna",
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-021",
+  "city": "Vienna"
+ },
+ {
+  "name": "48er-Tandler Margareten",
+  "type": "charity",
+  "neighborhood": "Margareten (5th)",
+  "address": "Siebenbrunnenfeldgasse 3, 1050 Vienna",
+  "lat": 48.181442,
+  "lng": 16.35276,
+  "price": 1,
+  "hours": "Wed-Sat 10-18",
+  "tags": [
+   "city reuse shop",
+   "swaps",
+   "charity"
+  ],
+  "why": "The city's reuse store: rescued goods at tiny prices; hosts swaps.",
+  "instagram": null,
+  "website": "https://48ertandler.wien.gv.at",
+  "sources": [
+   "48er-Tandler site"
+  ],
+  "source_links": [
+   "https://48ertandler.wien.gv.at/?p=8096"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-022",
+  "city": "Vienna"
+ },
+ {
+  "name": "48er-Tandler Donaustadt",
+  "type": "charity",
+  "neighborhood": "Donaustadt (22nd)",
+  "address": "Percostrasse 2, 1220 Vienna",
+  "lat": 48.263866,
+  "lng": 16.466032,
+  "price": 1,
+  "hours": "Wed-Sat 10-18",
+  "tags": [
+   "city reuse shop",
+   "furniture"
+  ],
+  "why": "Second, larger city reuse store out east.",
+  "instagram": null,
+  "website": "https://48ertandler.wien.gv.at",
+  "sources": [
+   "48er-Tandler site"
+  ],
+  "source_links": [
+   "https://48ertandler.wien.gv.at/?p=8096"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-023",
+  "city": "Vienna"
+ },
+ {
+  "name": "Bocca Lupo",
+  "type": "consignment",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Seilergasse 6, 1010 Vienna",
+  "lat": 48.207565,
+  "lng": 16.370893,
+  "price": 3,
+  "hours": "Mon-Fri 10:30-18:30, Sat 10-18",
+  "tags": [
+   "luxury",
+   "Chanel",
+   "shoes"
+  ],
+  "why": "Rummage through Chanel, Gucci and Hermes in the old town.",
+  "instagram": null,
+  "website": "https://www.boccalupo.at",
+  "sources": [
+   "wien.info Vintage Vienna"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514"
+  ],
+  "recurring": null,
+  "verify": "Map data lists Bocca Lupo at Landskrongasse 1 (1st) and Hintzerstrasse 9 (3rd).",
+  "id": "vie-024",
+  "city": "Vienna"
+ },
+ {
+  "name": "Silvia Milano Second Hand",
+  "type": "consignment",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Schultergasse 4, 1010 Vienna",
+  "lat": 48.211319,
+  "lng": 16.37134,
+  "price": 3,
+  "hours": "Mon-Fri 10-18:30, Sat 10-18",
+  "tags": [
+   "designer"
+  ],
+  "why": "Designer labels from Chanel to Prada.",
+  "instagram": null,
+  "website": "http://silviamilano.com/",
+  "sources": [
+   "wien.info Vintage Vienna"
+  ],
+  "source_links": [
+   "https://www.wien.info/en/lifestyle-scene/trendy/vintage-vienna-second-hand-fashion-364514"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-025",
+  "city": "Vienna"
+ },
+ {
+  "name": "Project Shop Vienna",
+  "type": "vintage",
+  "neighborhood": "Josefstadt (8th)",
+  "address": "Alser Strasse 41, 1080 Vienna",
+  "lat": 48.215145,
+  "lng": 16.347481,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "artist collabs",
+   "pop-ups"
+  ],
+  "why": "Single vintage pieces with monthly artist pop-ups.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-026",
+  "city": "Vienna"
+ },
+ {
+  "name": "Volkshilfe Vintage Shop",
+  "type": "charity",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Berggasse 20, 1090 Vienna",
+  "lat": 48.218479,
+  "lng": 16.36343,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "charity",
+   "social enterprise"
+  ],
+  "why": "Charity vintage shop run as a social enterprise.",
+  "instagram": null,
+  "website": "https://www.volkshilfe-wien.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in map data only this round.",
+  "id": "vie-027",
+  "city": "Vienna"
+ },
+ {
+  "name": "Outfit Secondo",
+  "type": "thrift",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Nussdorfer Strasse 32, 1090 Vienna",
+  "lat": 48.226055,
+  "lng": 16.355425,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "winter coats",
+   "cheap"
+  ],
+  "why": "Low prices on winter jackets and dresses.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-028",
+  "city": "Vienna"
+ },
+ {
+  "name": "Vintage Closet",
+  "type": "vintage",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Taborstrasse 55, 1020 Vienna",
+  "lat": 48.221027,
+  "lng": 16.38166,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "weekly new stock",
+   "DJ pop-ups"
+  ],
+  "why": "New stock every week and DJ pop-ups.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": "Second branch at Spitalgasse 13 (9th).",
+  "id": "vie-029",
+  "city": "Vienna"
+ },
+ {
+  "name": "Mint Condition",
+  "type": "vintage",
+  "neighborhood": "Landstrasse (3rd)",
+  "address": "Kegelgasse 4-6, 1030 Vienna",
+  "lat": 48.207951,
+  "lng": 16.388575,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand clothing shop near the Hundertwasser House.",
+  "instagram": null,
+  "website": "http://www.mymint-shop.com/",
+  "sources": [
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-030",
+  "city": "Vienna"
+ },
+ {
+  "name": "Tauschboutique Cambio",
+  "type": "consignment",
+  "neighborhood": "Favoriten (10th)",
+  "address": "Erlachgasse 98, 1100 Vienna",
+  "lat": 48.177216,
+  "lng": 16.375168,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "mid to high-end brands"
+  ],
+  "why": "Consignment of mid to high-end brands.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-031",
+  "city": "Vienna"
+ },
+ {
+  "name": "Sylvis Tauschecke",
+  "type": "swap",
+  "neighborhood": "Ottakring (16th)",
+  "address": "Wilhelminenstrasse 53, 1160 Vienna",
+  "lat": 48.216854,
+  "lng": 16.313265,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "swap",
+   "sorted stock"
+  ],
+  "why": "Large sorted stock; trade in your own clothes.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things second-hand",
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/3292/second-hand/about:blank",
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-032",
+  "city": "Vienna"
+ },
+ {
+  "name": "Onemore Vintage Kilo Sale",
+  "type": "thrift",
+  "neighborhood": "Ottakring (17th border)",
+  "address": "Ottakringer Strasse 10, 1170 Vienna",
+  "lat": 48.215267,
+  "lng": 16.340254,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kilo sale",
+   "hidden gem"
+  ],
+  "why": "Pay-by-weight vintage, a hidden gem outside the Neubau crawl.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in map data only this round.",
+  "id": "vie-033",
+  "city": "Vienna"
+ },
+ {
+  "name": "Holy Garbage",
+  "type": "vintage",
+  "neighborhood": "Waehring (18th)",
+  "address": "Waehringer Strasse 138, 1180 Vienna",
+  "lat": 48.2272,
+  "lng": 16.339943,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "coffee"
+  ],
+  "why": "Vintage with a coffee bar inside.",
+  "instagram": null,
+  "website": "http://www.holygarbage.com/",
+  "sources": [
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-034",
+  "city": "Vienna"
+ },
+ {
+  "name": "Kostnixladen",
+  "type": "swap",
+  "neighborhood": "Meidling (12th)",
+  "address": "Erlgasse 27, 1120 Vienna",
+  "lat": 48.177395,
+  "lng": 16.327892,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "free shop"
+  ],
+  "why": "Free shop: take what you need, leave what you do not.",
+  "instagram": null,
+  "website": "http://www.kostnixladen.at/",
+  "sources": [
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-035",
+  "city": "Vienna"
+ },
+ {
+  "name": "Naschmarkt Flea Market",
+  "type": "flea",
+  "neighborhood": "Wieden/Mariahilf (by U4 Kettenbrueckengasse)",
+  "address": "Linke Wienzeile at Kettenbrueckengasse, 1060 Vienna",
+  "lat": 48.197182,
+  "lng": 16.357885,
+  "price": 1,
+  "hours": "Sat ~6:30-14:00",
+  "tags": [
+   "400 stalls",
+   "antiques",
+   "vinyl",
+   "vintage"
+  ],
+  "why": "Vienna's classic Saturday flea; go early, then eat at the Naschmarkt.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Leonardo Hotels flea guide",
+   "1000things flea markets",
+   "Lemon8 @emma.jo"
+  ],
+  "source_links": [
+   "https://www.leonardohotels.co.uk/blog/best-flea-markets-in-vienna",
+   "https://www.1000thingsmagazine.com/de/a/25649/ausgefallene-flohmaerkte-wien/",
+   "https://www.lemon8-app.com/emma.jo/7279416178114609670?region=id"
+  ],
+  "recurring": "Saturdays 6:30-14:00 (some sources say 15:00)",
+  "verify": null,
+  "id": "vie-036",
+  "city": "Vienna"
+ },
+ {
+  "name": "METAMarkt",
+  "type": "flea",
+  "neighborhood": "Donaustadt (22nd)",
+  "address": "Stadlauer Strasse 41a, 1220 Vienna",
+  "lat": 48.232483,
+  "lng": 16.45578,
+  "price": 1,
+  "hours": "Sat-Sun 8-15",
+  "tags": [
+   "indoor",
+   "all weather"
+  ],
+  "why": "Indoor flea halls, good for rainy or cold weekends.",
+  "instagram": null,
+  "website": "http://www.metamarkt.at/",
+  "sources": [
+   "Leonardo Hotels flea guide",
+   "1000things flea markets"
+  ],
+  "source_links": [
+   "https://www.leonardohotels.co.uk/blog/best-flea-markets-in-vienna",
+   "https://www.1000thingsmagazine.com/de/a/25649/ausgefallene-flohmaerkte-wien/"
+  ],
+  "recurring": "Saturdays and Sundays 8-15",
+  "verify": null,
+  "id": "vie-037",
+  "city": "Vienna"
+ },
+ {
+  "name": "Wild im West Flea Market",
+  "type": "flea",
+  "neighborhood": "Heiligenstadt (19th)",
+  "address": "Heiligenstaedter Laende 31, 1190 Vienna",
+  "lat": 48.24424,
+  "lng": 16.365997,
+  "price": 2,
+  "hours": "Sun market; Sat evening night market",
+  "tags": [
+   "DJ",
+   "trendy",
+   "drinks"
+  ],
+  "why": "Young, trendy flea with DJs; moved to Heiligenstadt in spring 2026.",
+  "instagram": null,
+  "website": "https://www.wildimwest.at/",
+  "sources": [
+   "ORF Wien 2026",
+   "1000things flea markets"
+  ],
+  "source_links": [
+   "https://wien.orf.at/stories/3354676/",
+   "https://www.1000thingsmagazine.com/de/a/25649/ausgefallene-flohmaerkte-wien/"
+  ],
+  "recurring": "Sundays, plus Saturday night market",
+  "verify": null,
+  "id": "vie-038",
+  "city": "Vienna"
+ },
+ {
+  "name": "Riesenflohmarkt Wienerberg",
+  "type": "flea",
+  "neighborhood": "Favoriten (10th)",
+  "address": "Wienerbergstrasse 27a, 1100 Vienna",
+  "lat": 48.170277,
+  "lng": 16.340097,
+  "price": 1,
+  "hours": "Sun 7-13",
+  "tags": [
+   "huge",
+   "bargains"
+  ],
+  "why": "Big Sunday car-park flea for everyday bargains.",
+  "instagram": null,
+  "website": "http://www.flohmarkt-wienerberg.com/",
+  "sources": [
+   "Leonardo Hotels flea guide",
+   "ganz-wien second hand"
+  ],
+  "source_links": [
+   "https://www.leonardohotels.co.uk/blog/best-flea-markets-in-vienna",
+   "https://www.ganz-wien.at/lifestyle/second-hand.html"
+  ],
+  "recurring": "Sundays 7-13 (one source says April-October only)",
+  "verify": null,
+  "id": "vie-039",
+  "city": "Vienna"
+ },
+ {
+  "name": "Flea Market at Autokino",
+  "type": "flea",
+  "neighborhood": "Gross-Enzersdorf (just outside Vienna)",
+  "address": "Autokinostrasse 2, 2301 Gross-Enzersdorf",
+  "lat": 48.203667,
+  "lng": 16.540874,
+  "price": 1,
+  "hours": "Sun 5:30-13:30",
+  "tags": [
+   "huge",
+   "free entry"
+  ],
+  "why": "Very large Sunday market at the drive-in cinema; free entry.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Leonardo Hotels flea guide",
+   "1000things flea markets"
+  ],
+  "source_links": [
+   "https://www.leonardohotels.co.uk/blog/best-flea-markets-in-vienna",
+   "https://www.1000thingsmagazine.com/de/a/25649/ausgefallene-flohmaerkte-wien/"
+  ],
+  "recurring": "Sundays 5:30-13:30, year-round",
+  "verify": null,
+  "id": "vie-040",
+  "city": "Vienna"
+ },
+ {
+  "name": "7*Stern Flea Market",
+  "type": "flea",
+  "neighborhood": "Neubau (7th)",
+  "address": "Siebensterngasse 31, 1070 Vienna",
+  "lat": 48.202015,
+  "lng": 16.351524,
+  "price": 2,
+  "hours": "Monthly pop-up, check Instagram",
+  "tags": [
+   "70s-2000s",
+   "pop-up"
+  ],
+  "why": "Monthly pop-up flea of 70s-2000s fashion at Cafe 7*Stern.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things flea markets"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/25649/ausgefallene-flohmaerkte-wien/"
+  ],
+  "recurring": "Monthly pop-up; dates on Instagram",
+  "verify": null,
+  "id": "vie-041",
+  "city": "Vienna"
+ },
+ {
+  "name": "Solidarity Flea Market",
+  "type": "flea",
+  "neighborhood": "Josefstadt (8th)",
+  "address": "Lange Gasse 11, 1080 Vienna",
+  "lat": 48.207352,
+  "lng": 16.352711,
+  "price": 1,
+  "hours": "Monthly, Oct-Jun",
+  "tags": [
+   "charity",
+   "donations"
+  ],
+  "why": "Monthly charity flea; proceeds go to a different nonprofit each time.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "1000things flea markets"
+  ],
+  "source_links": [
+   "https://www.1000thingsmagazine.com/de/a/25649/ausgefallene-flohmaerkte-wien/"
+  ],
+  "recurring": "Monthly, October to June",
+  "verify": null,
+  "id": "vie-042",
+  "city": "Vienna"
+ }
+]
