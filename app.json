@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "thrift-guide-app",
+    "name": "Thrift Guide",
     "slug": "thrift-guide-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,13 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Thrift Guide",
+      "themeColor": "#7E9C78"
+    },
+    "scheme": "thriftguide",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
     }
   }
 }
