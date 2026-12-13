@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Thrift Guide",
+    "name": "Twyce",
     "slug": "thrift-guide-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,7 +20,7 @@
     },
     "web": {
       "favicon": "./assets/favicon.png",
-      "name": "Thrift Guide",
+      "name": "Twyce",
       "themeColor": "#7E9C78"
     },
     "scheme": "thriftguide",

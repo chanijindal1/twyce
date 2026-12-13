@@ -29,7 +29,7 @@ type Ctx = State & {
   addGem: (g: Omit<Gem, 'id'>) => void;
 };
 
-const KEY = 'thrift-guide-state-v1';
+const KEY = 'twyce-state-v1';
 const initial: State = { cityId: 'amsterdam', favorites: [], events: [], gems: [] };
 const AppContext = createContext<Ctx | null>(null);
 

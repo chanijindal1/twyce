@@ -21,7 +21,7 @@ export default function HomeScreen({ navigation }: any) {
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.paper }} edges={['top']}>
       <ScrollView contentContainerStyle={{ paddingBottom: 32 }}>
         <View style={{ paddingHorizontal: 16, paddingTop: 8 }}>
-          <Text style={{ fontSize: 28, fontWeight: '800', color: colors.ink }}>Thrift Guide</Text>
+          <Text style={{ fontSize: 28, fontWeight: '800', color: colors.ink }}>Twyce</Text>
           <Text style={{ fontSize: 15, color: colors.quiet, marginTop: 4 }}>Secondhand shops, flea markets and swaps, city by city.</Text>
         </View>
         <View style={{ marginTop: 14 }}>
