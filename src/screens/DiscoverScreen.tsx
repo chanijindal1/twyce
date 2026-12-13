@@ -8,13 +8,16 @@ import { cityById } from '../data';
 import { useApp } from '../store';
 import { colors, typeOf } from '../theme';
 
-export default function DiscoverScreen({ navigation }: any) {
+export default function DiscoverScreen({ navigation, route }: any) {
   const { cityId } = useApp();
   const city = cityById(cityId);
   const [q, setQ] = useState('');
   const [type, setType] = useState<string | null>(null);
-  const [view, setView] = useState<'list' | 'map'>('list');
+  const [view, setView] = useState<'list' | 'map'>(route?.params?.view ?? 'map');
 
+  React.useEffect(() => {
+    if (route?.params?.view) setView(route.params.view);
+  }, [route?.params?.view]);
   const types = useMemo(() => Array.from(new Set(city.stores.map((s) => s.type))), [city]);
   const results = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -32,7 +35,7 @@ export default function DiscoverScreen({ navigation }: any) {
       <View style={{ paddingHorizontal: 16, paddingTop: 8, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
         <Text style={{ fontSize: 28, fontWeight: '800', color: colors.ink }}>Discover</Text>
         <View style={{ flexDirection: 'row', backgroundColor: colors.card, borderRadius: 10, borderWidth: 1, borderColor: colors.line, overflow: 'hidden' }}>
-          {(['list', 'map'] as const).map((v) => (
+          {(['map', 'list'] as const).map((v) => (
             <Pressable key={v} onPress={() => setView(v)} style={{ paddingHorizontal: 12, paddingVertical: 7, backgroundColor: view === v ? colors.sage : 'transparent', flexDirection: 'row', gap: 4, alignItems: 'center' }}>
               <Ionicons name={v === 'list' ? 'list-outline' : 'map-outline'} size={16} color={view === v ? '#fff' : colors.ink} />
               <Text style={{ fontWeight: '600', color: view === v ? '#fff' : colors.ink }}>{v === 'list' ? 'List' : 'Map'}</Text>

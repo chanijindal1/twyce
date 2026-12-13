@@ -1,6 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
+import StoreMap from '../components/StoreMap';
 import React from 'react';
-import { ScrollView, Text, View } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { CityPicker, Empty, SectionTitle, StoreCard, Button } from '../components/ui';
 import { cityById, storeById } from '../data';
@@ -26,6 +27,13 @@ export default function HomeScreen({ navigation }: any) {
         </View>
         <View style={{ marginTop: 14 }}>
           <CityPicker />
+        </View>
+
+        <SectionTitle right={<Pressable onPress={() => navigation.navigate('Discover', { view: 'map' })}><Text style={{ color: colors.sageDark, fontWeight: '700' }}>Full map</Text></Pressable>}>
+          {city.stores.length} spots in {city.name}
+        </SectionTitle>
+        <View style={{ height: 240, marginHorizontal: 16, borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: colors.line }}>
+          <StoreMap key={city.id} stores={city.stores} center={city.center} zoom={city.zoom} onOpen={open} />
         </View>
 
         <SectionTitle>Your saved spots in {city.name}</SectionTitle>

@@ -1,6 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { ScrollView, Text, View } from 'react-native';
+import StoreMap from '../components/StoreMap';
 import { Button, TypeBadge } from '../components/ui';
 import { storeById } from '../data';
 import { useApp } from '../store';
@@ -34,6 +35,9 @@ export default function StoreScreen({ route }: any) {
         <Row icon="cash-outline" text={store.price ? `Prices: ${priceLabel(store.price, store.city)}` : null} />
         <Row icon="pricetags-outline" text={store.tags?.length ? store.tags.join(', ') : null} />
         <Row icon="alert-circle-outline" text={store.verify ? `Heads up: ${store.verify}` : null} />
+      </View>
+      <View style={{ height: 180, borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: colors.line }}>
+        <StoreMap stores={[store]} center={[store.lat, store.lng]} zoom={15} onOpen={() => {}} />
       </View>
       <View style={{ gap: 10 }}>
         <Button label="Directions" icon="navigate-outline" onPress={() => openDirections(store)} />

@@ -7,7 +7,11 @@ export default function StoreMap({ stores, center, zoom, onOpen }: { stores: Sto
   return (
     <WebView
       originWhitelist={['*']}
-      source={{ html: mapHtml(stores, center, zoom) }}
+      source={{ html: mapHtml(stores, center, zoom), baseUrl: 'https://twyce.app/' }}
+      javaScriptEnabled
+      domStorageEnabled
+      scrollEnabled={false}
+      nestedScrollEnabled
       onMessage={(e) => {
         try {
           const m = JSON.parse(e.nativeEvent.data);
