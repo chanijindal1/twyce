@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useCallback, useMemo, useState } from 'react';
 import { FlatList, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import StoreMap from '../components/StoreMap';
+import MapWithCards from '../components/MapWithCards';
 import { Chip, CityPicker, Empty, StoreCard } from '../components/ui';
 import { cityById } from '../data';
 import { useApp } from '../store';
@@ -71,7 +71,7 @@ export default function DiscoverScreen({ navigation, route }: any) {
       </Text>
       {view === 'map' ? (
         <View style={{ flex: 1, marginHorizontal: 16, marginBottom: 12, borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: colors.line }}>
-          <StoreMap key={city.id + (type ?? '') + q} stores={results} center={city.center} zoom={city.zoom} onOpen={open} />
+          <MapWithCards key={city.id + (type ?? '') + q} stores={results} center={city.center} zoom={city.zoom} onOpen={open} />
         </View>
       ) : (
         <FlatList

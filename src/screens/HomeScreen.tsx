@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import StoreMap from '../components/StoreMap';
+import MapWithCards from '../components/MapWithCards';
 import React from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -32,8 +32,8 @@ export default function HomeScreen({ navigation }: any) {
         <SectionTitle right={<Pressable onPress={() => navigation.navigate('Discover', { view: 'map' })}><Text style={{ color: colors.sageDark, fontWeight: '700' }}>Full map</Text></Pressable>}>
           {city.stores.length} spots in {city.name}
         </SectionTitle>
-        <View style={{ height: 240, marginHorizontal: 16, borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: colors.line }}>
-          <StoreMap key={city.id} stores={city.stores} center={city.center} zoom={city.zoom} onOpen={open} />
+        <View style={{ height: 340, marginHorizontal: 16, borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: colors.line }}>
+          <MapWithCards key={city.id} stores={city.stores} center={city.center} zoom={city.zoom} onOpen={open} />
         </View>
 
         <SectionTitle>Your saved spots in {city.name}</SectionTitle>

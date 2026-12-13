@@ -37,7 +37,7 @@ export default function StoreScreen({ route }: any) {
         <Row icon="alert-circle-outline" text={store.verify ? `Heads up: ${store.verify}` : null} />
       </View>
       <View style={{ height: 180, borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: colors.line }}>
-        <StoreMap stores={[store]} center={[store.lat, store.lng]} zoom={15} onOpen={() => {}} />
+        <StoreMap stores={[store]} center={[store.lat, store.lng]} zoom={15}  />
       </View>
       <View style={{ gap: 10 }}>
         <Button label="Directions" icon="navigate-outline" onPress={() => openDirections(store)} />
