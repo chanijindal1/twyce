@@ -26,6 +26,15 @@
     "scheme": "thriftguide",
     "runtimeVersion": {
       "policy": "sdkVersion"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "27d4d6ab-8169-4c12-a150-5d22e3d67088"
+      }
+    },
+    "owner": "chanijindal",
+    "updates": {
+      "url": "https://u.expo.dev/27d4d6ab-8169-4c12-a150-5d22e3d67088"
     }
   }
 }
