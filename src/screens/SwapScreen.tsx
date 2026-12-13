@@ -7,7 +7,13 @@ import { cityById } from '../data';
 import { useApp } from '../store';
 import { colors } from '../theme';
 
-const KINDS = ['Clothing swap', 'Yard sale', 'Pop-up market', 'Closet sale'];
+const KINDS = ['Clothing swap', 'Yard sale', 'Estate sale', 'Pop-up market', 'Closet sale'];
+
+const ESTATE_TIPS: Record<string, string> = {
+  amsterdam: 'In the Netherlands estate sales are called house clearance sales. Look on Marktplaats for "inboedel" or "woningontruiming" listings, and check auction houses with estate days. Most cleared homes end up in kringloop (thrift) stores, so those restock fast.',
+  vienna: 'In Vienna estates usually go to the Dorotheum auction house or to clearance dealers (search "Verlassenschaft" or "Haushaltsauflösung" on willhaben). Viewing days are free to walk around.',
+  la: 'Estate sales are common in LA, mostly on weekends. Listings go up a few days ahead on estate sale sites.',
+};
 
 function Field(props: any) {
   return (
@@ -29,7 +35,7 @@ export default function SwapScreen({ navigation }: any) {
   const [notes, setNotes] = useState('');
   const [kind, setKind] = useState(KINDS[0]);
   const mine = events.filter((e) => e.city === cityId);
-  const recurring = city.stores.filter((s) => s.recurring || s.type === 'swap' || s.type === 'flea' || s.type === 'market');
+  const recurring = city.stores.filter((s) => s.recurring || s.type === 'swap' || s.type === 'flea' || s.type === 'market' || s.type === 'estate');
 
   const save = () => {
     if (!title.trim() || !date.trim() || !place.trim()) {
@@ -47,7 +53,7 @@ export default function SwapScreen({ navigation }: any) {
         <ScrollView contentContainerStyle={{ paddingBottom: 32 }} keyboardShouldPersistTaps="handled">
           <View style={{ paddingHorizontal: 16, paddingTop: 8 }}>
             <Text style={{ fontSize: 28, fontWeight: '800', color: colors.ink }}>Swap</Text>
-            <Text style={{ fontSize: 15, color: colors.quiet, marginTop: 4 }}>Clothing swaps, yard sales and secondhand markets.</Text>
+            <Text style={{ fontSize: 15, color: colors.quiet, marginTop: 4 }}>Clothing swaps, yard sales, estate sales and secondhand markets.</Text>
           </View>
           <View style={{ marginTop: 14 }}><CityPicker /></View>
 
@@ -59,7 +65,7 @@ export default function SwapScreen({ navigation }: any) {
               <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
                 {KINDS.map((k) => <Chip key={k} label={k} active={kind === k} onPress={() => setKind(k)} />)}
               </ScrollView>
-              <Field placeholder="Event name, e.g. Sunday closet swap" value={title} onChangeText={setTitle} />
+              <Field placeholder="Event name, e.g. Sunday closet swap or estate sale" value={title} onChangeText={setTitle} />
               <Field placeholder="When, e.g. Sat 14 Feb, 11:00-15:00" value={date} onChangeText={setDate} />
               <Field placeholder={`Where in ${city.name}`} value={place} onChangeText={setPlace} />
               <Field placeholder="Notes: sizes, what to bring, entry fee" value={notes} onChangeText={setNotes} multiline style={{ minHeight: 70, textAlignVertical: 'top' }} />
@@ -88,7 +94,13 @@ export default function SwapScreen({ navigation }: any) {
             <Empty icon="people-outline" title="Host a swap" text="Set up a clothing swap or yard sale and keep the details here." />
           )}
 
-          <SectionTitle>Markets and swaps in {city.name}</SectionTitle>
+          <SectionTitle>Estate and house clearance sales</SectionTitle>
+          <View style={{ marginHorizontal: 16, backgroundColor: colors.card, borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 14, flexDirection: 'row', gap: 12 }}>
+            <Ionicons name="home-outline" size={22} color={colors.gold} />
+            <Text style={{ flex: 1, fontSize: 14, color: colors.ink, lineHeight: 20 }}>{ESTATE_TIPS[cityId] ?? 'Estate sales are where whole households are sold at once. Add one you find with Host one above.'}</Text>
+          </View>
+
+          <SectionTitle>Markets, swaps and estate sales in {city.name}</SectionTitle>
           {recurring.length ? (
             <View style={{ paddingHorizontal: 16, gap: 10 }}>
               {recurring.map((s) => <StoreCard key={s.id} store={s} onPress={() => navigation.navigate('Store', { id: s.id })} />)}

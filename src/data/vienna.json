@@ -1193,5 +1193,30 @@
   "verify": null,
   "id": "vie-042",
   "city": "Vienna"
+ },
+ {
+  "name": "Dorotheum",
+  "type": "estate",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Dorotheergasse 17, 1010 Vienna",
+  "lat": 48.2069,
+  "lng": 16.3694,
+  "price": 3,
+  "hours": "Mon-Fri 10-18, Sat 9-17",
+  "tags": [
+   "auctions",
+   "estates",
+   "antiques",
+   "jewellery"
+  ],
+  "why": "Vienna's historic auction house; whole estates and collections go under the hammer, and you can browse the viewing rooms for free.",
+  "instagram": "dorotheum",
+  "website": "https://www.dorotheum.com/en/c/collections-and-estates-18",
+  "sources": [
+   "Dorotheum",
+   "wien.info"
+  ],
+  "recurring": "Auctions most weeks, viewing days before each",
+  "verify": "Check the auction calendar for viewing days"
  }
 ]

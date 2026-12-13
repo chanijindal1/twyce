@@ -22,6 +22,7 @@ export const typeInfo: Record<string, { label: string; color: string; icon: stri
   flea: { label: 'Flea market', color: colors.rouge, icon: 'storefront-outline' },
   market: { label: 'Market', color: colors.rouge, icon: 'storefront-outline' },
   antiques: { label: 'Antiques', color: colors.gold, icon: 'time-outline' },
+  estate: { label: 'Estate sale', color: colors.gold, icon: 'home-outline' },
   swap: { label: 'Swap', color: colors.rose, icon: 'swap-horizontal-outline' },
   seller: { label: 'Independent seller', color: colors.blue, icon: 'person-outline' },
 };
