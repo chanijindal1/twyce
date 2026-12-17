@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { storeById } from './data';
 import React, { createContext, useContext, useEffect, useState } from 'react';
 
 export type SwapEvent = {
@@ -55,9 +56,11 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     toggleFavorite: (id) =>
       setState((s) => ({
         ...s,
-        favorites: s.favorites.includes(id) ? s.favorites.filter((f) => f !== id) : [...s.favorites, id],
+        favorites: s.favorites.some((f) => storeById(f)?.id === id)
+          ? s.favorites.filter((f) => storeById(f)?.id !== id)
+          : [...s.favorites, id],
       })),
-    isFavorite: (id) => state.favorites.includes(id),
+    isFavorite: (id) => state.favorites.some((f) => f === id || storeById(f)?.id === id),
     addEvent: (e) => setState((s) => ({ ...s, events: [{ ...e, id: uid() }, ...s.events] })),
     removeEvent: (id) => setState((s) => ({ ...s, events: s.events.filter((e) => e.id !== id) })),
     addGem: (g) => setState((s) => ({ ...s, gems: [{ ...g, id: uid() }, ...s.gems] })),

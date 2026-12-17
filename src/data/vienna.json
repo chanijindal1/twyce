@@ -560,32 +560,6 @@
   "city": "Vienna"
  },
  {
-  "name": "Humana Wieden",
-  "type": "charity",
-  "neighborhood": "Wieden (4th)",
-  "address": "Wiedner Hauptstrasse 23-25, 1040 Vienna",
-  "lat": 48.195522,
-  "lng": 16.367258,
-  "price": 1,
-  "hours": "Mon-Sat, shop hours",
-  "tags": [
-   "chain"
-  ],
-  "why": "Charity branch a few minutes from the Naschmarkt.",
-  "instagram": null,
-  "website": "https://www.humana.at",
-  "sources": [
-   "Overture Maps"
-  ],
-  "source_links": [
-   "https://overturemaps.org"
-  ],
-  "recurring": null,
-  "verify": null,
-  "id": "vie-020",
-  "city": "Vienna"
- },
- {
   "name": "Carla Mittersteig",
   "type": "charity",
   "neighborhood": "Margareten (5th)",
@@ -752,33 +726,6 @@
   "city": "Vienna"
  },
  {
-  "name": "Volkshilfe Vintage Shop",
-  "type": "charity",
-  "neighborhood": "Alsergrund (9th)",
-  "address": "Berggasse 20, 1090 Vienna",
-  "lat": 48.218479,
-  "lng": 16.36343,
-  "price": 1,
-  "hours": "Check before going",
-  "tags": [
-   "charity",
-   "social enterprise"
-  ],
-  "why": "Charity vintage shop run as a social enterprise.",
-  "instagram": null,
-  "website": "https://www.volkshilfe-wien.at",
-  "sources": [
-   "Overture Maps"
-  ],
-  "source_links": [
-   "https://overturemaps.org"
-  ],
-  "recurring": null,
-  "verify": "Found in map data only this round.",
-  "id": "vie-027",
-  "city": "Vienna"
- },
- {
   "name": "Outfit Secondo",
   "type": "thrift",
   "neighborhood": "Alsergrund (9th)",
@@ -909,33 +856,6 @@
   "recurring": null,
   "verify": null,
   "id": "vie-032",
-  "city": "Vienna"
- },
- {
-  "name": "Onemore Vintage Kilo Sale",
-  "type": "thrift",
-  "neighborhood": "Ottakring (17th border)",
-  "address": "Ottakringer Strasse 10, 1170 Vienna",
-  "lat": 48.215267,
-  "lng": 16.340254,
-  "price": 1,
-  "hours": "Check before going",
-  "tags": [
-   "kilo sale",
-   "hidden gem"
-  ],
-  "why": "Pay-by-weight vintage, a hidden gem outside the Neubau crawl.",
-  "instagram": null,
-  "website": null,
-  "sources": [
-   "Overture Maps"
-  ],
-  "source_links": [
-   "https://overturemaps.org"
-  ],
-  "recurring": null,
-  "verify": "Found in map data only this round.",
-  "id": "vie-033",
   "city": "Vienna"
  },
  {
@@ -1195,6 +1115,298 @@
   "city": "Vienna"
  },
  {
+  "name": "Curated by Staub",
+  "type": "vintage",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Leopoldsgasse 27a, 1020 Vienna",
+  "lat": 48.218513,
+  "lng": 16.377253,
+  "price": 2,
+  "hours": "Thu-Fri 10-18, Sat 10-17",
+  "tags": [
+   "curated",
+   "knitwear",
+   "coats",
+   "near Karmelitermarkt"
+  ],
+  "why": "Hand-picked vintage for women and men (cardigans, leather coats, knits) by the Karmelitermarkt.",
+  "instagram": "curatedbystaub",
+  "website": "https://www.curatedbystaub.com",
+  "sources": [
+   "curated by staub site",
+   "Chani"
+  ],
+  "source_links": [
+   "https://www.curatedbystaub.com/pages/our-store-1"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-043"
+ },
+ {
+  "name": "Das Neue Schwarz",
+  "type": "consignment",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Landskrongasse 1, 1010 Vienna",
+  "lat": 48.210148,
+  "lng": 16.37269,
+  "price": 3,
+  "hours": "Mon-Sat 10:30-18:30",
+  "tags": [
+   "designer",
+   "Helmut Lang",
+   "YSL"
+  ],
+  "why": "Vienna branch of the Berlin designer vintage store.",
+  "instagram": "dasneueschwarz.wien",
+  "website": "http://www.dasneueschwarz.de/",
+  "sources": [
+   "Notorious",
+   "Vienna Insider",
+   "Sunday Snug"
+  ],
+  "source_links": [
+   "https://notorious-mag.com/article/the-best-second-hand-shops-in-vienna-and-online/",
+   "https://viennainsider.com/vintage-shopping-vienna/",
+   "https://www.thesundaysnug.com/second-hand-stores-in-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-044"
+ },
+ {
+  "name": "First Fashion Secondhand",
+  "type": "consignment",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Krugerstrasse 10, 1010 Vienna",
+  "lat": 48.203773,
+  "lng": 16.371675,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "designer",
+   "since 1976",
+   "no Instagram"
+  ],
+  "why": "Old-school designer womenswear since 1976: Gucci, Chanel, Valentino.",
+  "instagram": null,
+  "website": "http://www.secondhandkrugerstrasse.com/",
+  "sources": [
+   "Notorious"
+  ],
+  "source_links": [
+   "https://notorious-mag.com/article/the-best-second-hand-shops-in-vienna-and-online/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-045"
+ },
+ {
+  "name": "Arian Alexander Commone",
+  "type": "vintage",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Gumpendorfer Strasse 63b, 1060 Vienna",
+  "lat": 48.196911,
+  "lng": 16.352657,
+  "price": 2,
+  "hours": "Fri 15-18, Sat-Sun 12-18",
+  "tags": [
+   "film wardrobe",
+   "styling advice"
+  ],
+  "why": "Film and theater wardrobe pieces with styling from the owner; open weekends.",
+  "instagram": "arianalexandercommone",
+  "website": "http://commone.at/",
+  "sources": [
+   "Notorious",
+   "Vienna Insider"
+  ],
+  "source_links": [
+   "https://notorious-mag.com/article/the-best-second-hand-shops-in-vienna-and-online/",
+   "https://viennainsider.com/vintage-shopping-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-046"
+ },
+ {
+  "name": "Unikatessen",
+  "type": "vintage",
+  "neighborhood": "Wieden (4th)",
+  "address": "Margaretenstrasse 45, 1040 Vienna",
+  "lat": 48.194244,
+  "lng": 16.362288,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "concept store",
+   "local designers"
+  ],
+  "why": "Concept store mixing one-off vintage with young designers.",
+  "instagram": "unikatessen",
+  "website": "http://www.unikatessen.at/",
+  "sources": [
+   "Notorious"
+  ],
+  "source_links": [
+   "https://notorious-mag.com/article/the-best-second-hand-shops-in-vienna-and-online/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-047"
+ },
+ {
+  "name": "Extra Schoen",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Kaiserstrasse 67, 1070 Vienna",
+  "lat": 48.203602,
+  "lng": 16.340055,
+  "price": 1,
+  "hours": "Tue-Fri 14-19, Sat 14-18",
+  "tags": [
+   "plus size",
+   "rockabilly",
+   "5-18 euro room"
+  ],
+  "why": "Plus-size 50s rockabilly vintage, with a cheap flea room.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Vienna Insider",
+   "Sunday Snug"
+  ],
+  "source_links": [
+   "https://viennainsider.com/vintage-shopping-vienna/",
+   "https://www.thesundaysnug.com/second-hand-stores-in-vienna/"
+  ],
+  "recurring": null,
+  "verify": "Hours come from an older article.",
+  "city": "Vienna",
+  "id": "vie-048"
+ },
+ {
+  "name": "Vintage & Rosenroth",
+  "type": "vintage",
+  "neighborhood": "Landstrasse (3rd)",
+  "address": "Salesianergasse 9, 1030 Vienna",
+  "lat": 48.19939,
+  "lng": 16.38102,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "1920s-1980s",
+   "hats",
+   "dresses"
+  ],
+  "why": "Mint-condition 1920s-80s dresses, hats and shoes.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Vienna Insider",
+   "Sunday Snug"
+  ],
+  "source_links": [
+   "https://viennainsider.com/vintage-shopping-vienna/",
+   "https://www.thesundaysnug.com/second-hand-stores-in-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-049"
+ },
+ {
+  "name": "First Class Second Hand",
+  "type": "consignment",
+  "neighborhood": "Hietzing (13th)",
+  "address": "Maxingstrasse 4, 1130 Vienna",
+  "lat": 48.184982,
+  "lng": 16.300571,
+  "price": 3,
+  "hours": "Mon-Fri 10-13 & 14-18, Sat 10-13",
+  "tags": [
+   "designer",
+   "near Schoenbrunn"
+  ],
+  "why": "Designer secondhand a short walk from Schoenbrunn.",
+  "instagram": null,
+  "website": "https://www.firstclass-secondhand.at/",
+  "sources": [
+   "Vienna Insider",
+   "Sunday Snug"
+  ],
+  "source_links": [
+   "https://viennainsider.com/vintage-shopping-vienna/",
+   "https://www.thesundaysnug.com/second-hand-stores-in-vienna/"
+  ],
+  "recurring": null,
+  "verify": "Map data marks this shop as closed; check before going.",
+  "city": "Vienna",
+  "id": "vie-050"
+ },
+ {
+  "name": "Kunst19 by BG",
+  "type": "antiques",
+  "neighborhood": "Doebling (19th)",
+  "address": "Billrothstrasse 61, 1190 Vienna",
+  "lat": 48.240437,
+  "lng": 16.348711,
+  "price": 3,
+  "hours": "Mon-Thu 11-18",
+  "tags": [
+   "couture vintage",
+   "ceramics",
+   "scarves"
+  ],
+  "why": "Antiques, ceramics and haute couture vintage scarves.",
+  "instagram": null,
+  "website": "http://www.kunst19-bg.at/",
+  "sources": [
+   "Vienna Insider",
+   "Sunday Snug"
+  ],
+  "source_links": [
+   "https://viennainsider.com/vintage-shopping-vienna/",
+   "https://www.thesundaysnug.com/second-hand-stores-in-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-051"
+ },
+ {
+  "name": "Vintagerie",
+  "type": "antiques",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Nelkengasse 4, 1060 Vienna",
+  "lat": 48.198349,
+  "lng": 16.352327,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "mid-century furniture",
+   "lighting"
+  ],
+  "why": "20th-century design furniture and lamps, restored on site.",
+  "instagram": null,
+  "website": "http://www.vintagerie.at/",
+  "sources": [
+   "Minimist"
+  ],
+  "source_links": [
+   "https://minimist.com/en/blog/9-best-second-hand-shops-in-vienna-you-must-visit-in-2025-full-review"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-052"
+ },
+ {
   "name": "Dorotheum",
   "type": "estate",
   "neighborhood": "Innere Stadt (1st)",
@@ -1206,10 +1418,9 @@
   "tags": [
    "auctions",
    "estates",
-   "antiques",
-   "jewellery"
+   "antiques"
   ],
-  "why": "Vienna's historic auction house; whole estates and collections go under the hammer, and you can browse the viewing rooms for free.",
+  "why": "Vienna's historic auction house; whole estates go under the hammer, and viewing rooms are free to browse.",
   "instagram": "dorotheum",
   "website": "https://www.dorotheum.com/en/c/collections-and-estates-18",
   "sources": [
@@ -1218,5 +1429,2414 @@
   ],
   "recurring": "Auctions most weeks, viewing days before each",
   "verify": "Check the auction calendar for viewing days"
+ },
+ {
+  "name": "Humana Wieden",
+  "type": "charity",
+  "neighborhood": "Wieden (4th)",
+  "address": "Wiedner Hauptstrasse 23-25, 1040 Vienna",
+  "lat": 48.195522,
+  "lng": 16.367258,
+  "price": 1,
+  "hours": "Mon-Sat, shop hours",
+  "tags": [
+   "chain"
+  ],
+  "why": "Charity branch a few minutes from the Naschmarkt.",
+  "instagram": null,
+  "website": "https://www.humana.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": null,
+  "id": "vie-020",
+  "city": "Vienna"
+ },
+ {
+  "name": "Volkshilfe Vintage Shop",
+  "type": "charity",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Berggasse 20, 1090 Vienna",
+  "lat": 48.218479,
+  "lng": 16.36343,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "charity",
+   "social enterprise"
+  ],
+  "why": "Charity vintage shop run as a social enterprise.",
+  "instagram": null,
+  "website": "https://www.volkshilfe-wien.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in map data only this round.",
+  "id": "vie-027",
+  "city": "Vienna"
+ },
+ {
+  "name": "Onemore Vintage Kilo Sale",
+  "type": "thrift",
+  "neighborhood": "Ottakring (17th border)",
+  "address": "Ottakringer Strasse 10, 1170 Vienna",
+  "lat": 48.215267,
+  "lng": 16.340254,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kilo sale",
+   "hidden gem"
+  ],
+  "why": "Pay-by-weight vintage, a hidden gem outside the Neubau crawl.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in map data only this round.",
+  "id": "vie-033",
+  "city": "Vienna"
+ },
+ {
+  "name": "Carla Nord",
+  "type": "charity",
+  "neighborhood": "Floridsdorf (21st)",
+  "address": "Steinheilgasse 3A, 1210 Vienna",
+  "lat": 48.264141,
+  "lng": 16.412258,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "Caritas",
+   "furniture"
+  ],
+  "why": "Big Caritas charity store north of the Danube.",
+  "instagram": null,
+  "website": "http://www.carla.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-053"
+ },
+ {
+  "name": "Humana Alsergrund",
+  "type": "charity",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Alserbachstr. 13 Stiege 1, 1090 Vienna",
+  "lat": 48.225067,
+  "lng": 16.357277,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain"
+  ],
+  "why": "Humana charity branch near Spittelau.",
+  "instagram": null,
+  "website": "http://www.humana.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-054"
+ },
+ {
+  "name": "Humana Penzing",
+  "type": "charity",
+  "neighborhood": "Penzing (14th)",
+  "address": "Hütteldorfer Str. 114, 1140 Vienna",
+  "lat": 48.199135,
+  "lng": 16.309437,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain"
+  ],
+  "why": "Humana charity branch in the west.",
+  "instagram": null,
+  "website": "http://www.humana.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-055"
+ },
+ {
+  "name": "Volkshilfe Vintage Shop Ottakring",
+  "type": "charity",
+  "neighborhood": "Ottakring (16th)",
+  "address": "Thaliastraße 130, 1160 Vienna",
+  "lat": 48.212376,
+  "lng": 16.313873,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "charity",
+   "social enterprise"
+  ],
+  "why": "Second Volkshilfe charity vintage shop.",
+  "instagram": null,
+  "website": "https://www.volkshilfe-wien.at/arbeit-beschaftigung-titel-tbd/sozialoekonomischer-betrieb-soeb/second-hand-shops",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-056"
+ },
+ {
+  "name": "Zweit.hand",
+  "type": "charity",
+  "neighborhood": "Hernals (17th)",
+  "address": "Hernalser Gürtel 43, 1170 Vienna",
+  "lat": 48.216694,
+  "lng": 16.34116,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "charity",
+   "neighborhood center"
+  ],
+  "why": "Neighborhood-center secondhand shop for a good cause.",
+  "instagram": null,
+  "website": "https://nachbarschaftszentren.at/projekte/zweit-hand",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-057"
+ },
+ {
+  "name": "Vinzi Shop",
+  "type": "charity",
+  "neighborhood": "Ottakring (16th)",
+  "address": "Veronikasse 25 Ecke, Ottakringer Str., 1170 Vienna",
+  "lat": 48.214954,
+  "lng": 16.33852,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "charity"
+  ],
+  "why": "Charity secondhand shop of the Vinzi social projects.",
+  "instagram": null,
+  "website": "http://www.vinzi.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-058"
+ },
+ {
+  "name": "Books4Life Wien",
+  "type": "charity",
+  "neighborhood": "Josefstadt (8th)",
+  "address": "Schlösselgasse 8, 1080 Vienna",
+  "lat": 48.212715,
+  "lng": 16.353405,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "books",
+   "charity"
+  ],
+  "why": "Charity used-book shop.",
+  "instagram": null,
+  "website": "https://www.b4l-wien.at/wp",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-059"
+ },
+ {
+  "name": "The Shop Around The Corner",
+  "type": "vintage",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Leopoldsgasse 27A, 1020 Vienna",
+  "lat": 48.218517,
+  "lng": 16.377274,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "curated"
+  ],
+  "why": "Secondhand shop at the same address as Curated by Staub.",
+  "instagram": null,
+  "website": "http://www.shoparoundthecorner.wien/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-060"
+ },
+ {
+  "name": "Mein Schatzeckerl",
+  "type": "thrift",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Leopoldsgasse 14, 1020 Vienna",
+  "lat": 48.220337,
+  "lng": 16.375832,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "bric-a-brac"
+  ],
+  "why": "Small secondhand shop on Leopoldsgasse, two doors from Curated by Staub.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-061"
+ },
+ {
+  "name": "Honest Second Hand",
+  "type": "thrift",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Czerningasse 15, 1020 Vienna",
+  "lat": 48.215271,
+  "lng": 16.388639,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "basics"
+  ],
+  "why": "Secondhand clothing near the Prater; posts as @honestsecondhand.",
+  "instagram": null,
+  "website": "http://www.honestsecondhand.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-062"
+ },
+ {
+  "name": "Second Hand Boutique Spatz",
+  "type": "thrift",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Grosse Sperlgasse 21-23, 1020 Vienna",
+  "lat": 48.217613,
+  "lng": 16.378109,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kids"
+  ],
+  "why": "Small secondhand boutique off Taborstrasse.",
+  "instagram": null,
+  "website": "http://www.pampelmuse-shop.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-063"
+ },
+ {
+  "name": "Bonbon Vintage Interieur",
+  "type": "antiques",
+  "neighborhood": "Leopoldstadt (2nd)",
+  "address": "Rotensterngasse 24, 1020 Vienna",
+  "lat": 48.217117,
+  "lng": 16.384121,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "interiors",
+   "furniture"
+  ],
+  "why": "Vintage furniture and interior pieces.",
+  "instagram": null,
+  "website": "http://www.bonbon-interior.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-064"
+ },
+ {
+  "name": "Wutai Vintage",
+  "type": "vintage",
+  "neighborhood": "Margareten (5th)",
+  "address": "Zentagasse 43, 1050 Vienna",
+  "lat": 48.189175,
+  "lng": 16.357592,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage clothing shop in Margareten.",
+  "instagram": null,
+  "website": "http://www.wutaivintage.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-065"
+ },
+ {
+  "name": "Stereogram",
+  "type": "vintage",
+  "neighborhood": "Margareten (5th)",
+  "address": "Schönbrunner Str. 10, 1050 Vienna",
+  "lat": 48.194653,
+  "lng": 16.360386,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "etsy seller"
+  ],
+  "why": "Vintage shop that also sells on Etsy, steps from the Naschmarkt.",
+  "instagram": null,
+  "website": "http://www.etsy.com/de/shop/StereogramVintage",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-066"
+ },
+ {
+  "name": "Second Hand Center",
+  "type": "thrift",
+  "neighborhood": "Margareten (5th)",
+  "address": "Margaretengürtel 120, 1050 Vienna",
+  "lat": 48.184395,
+  "lng": 16.346092,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand clothing on the Guertel.",
+  "instagram": null,
+  "website": "http://www.secondhandcenter.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-067"
+ },
+ {
+  "name": "Echt Guenstig",
+  "type": "thrift",
+  "neighborhood": "Margareten (5th)",
+  "address": "MARGARETENSTRAßE 69, 1050 Vienna",
+  "lat": 48.192024,
+  "lng": 16.359783,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "cheap"
+  ],
+  "why": "Budget secondhand on Margaretenstrasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-068"
+ },
+ {
+  "name": "Bags in the City",
+  "type": "consignment",
+  "neighborhood": "Margareten (5th)",
+  "address": "Schönbrunner Straße 68, 1050 Vienna",
+  "lat": 48.189838,
+  "lng": 16.352619,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "designer bags"
+  ],
+  "why": "Luxury secondhand bags.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-069"
+ },
+ {
+  "name": "Angel Baby Vintage",
+  "type": "vintage",
+  "neighborhood": "Mariahilf (6th)",
+  "address": "Linke Wienzeile 40, 1060 Vienna",
+  "lat": 48.19743,
+  "lng": 16.35918,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "Naschmarkt"
+  ],
+  "why": "Vintage shop on the Naschmarkt strip.",
+  "instagram": null,
+  "website": "http://www.worldofgovintage.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-070"
+ },
+ {
+  "name": "Past Perfect",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "KAISERSTRAßE 82, 1070 Vienna",
+  "lat": 48.205368,
+  "lng": 16.339998,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop on the Kaiserstrasse vintage strip.",
+  "instagram": null,
+  "website": "http://www.past-perfect.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-071"
+ },
+ {
+  "name": "Ikiel Second Hand",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "KAISERSTRAßE 68, 1070 Vienna",
+  "lat": 48.203876,
+  "lng": 16.340279,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand boutique opposite Extra Schoen.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-072"
+ },
+ {
+  "name": "Babaem Second Hand",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Lindengasse 7, 1070 Vienna",
+  "lat": 48.201103,
+  "lng": 16.354263,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kids"
+  ],
+  "why": "Secondhand fashion on Lindengasse.",
+  "instagram": null,
+  "website": "http://www.babaem.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-073"
+ },
+ {
+  "name": "Etcetera Design Second Hand",
+  "type": "consignment",
+  "neighborhood": "Neubau (7th)",
+  "address": "Neubaugasse 77, 1070 Vienna",
+  "lat": 48.205608,
+  "lng": 16.349018,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "designer"
+  ],
+  "why": "Designer secondhand on Neubaugasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-074"
+ },
+ {
+  "name": "Nichts Neues Vintage Interiors",
+  "type": "antiques",
+  "neighborhood": "Neubau (7th)",
+  "address": "Burggasse 85, 1070 Vienna",
+  "lat": 48.204197,
+  "lng": 16.343748,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "interiors"
+  ],
+  "why": "Vintage furniture and homeware on Burggasse.",
+  "instagram": null,
+  "website": "http://www.nichts-neues.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-075"
+ },
+ {
+  "name": "Freiverkauf",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Burggasse 33, 1070 Vienna",
+  "lat": 48.204166,
+  "lng": 16.352747,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "bric-a-brac"
+  ],
+  "why": "Secondhand shop on Burggasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-076"
+ },
+ {
+  "name": "Volksladen",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Mechitaristengasse 8, 1070 Vienna",
+  "lat": 48.206493,
+  "lng": 16.354092,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Small secondhand shop off Neustiftgasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-077"
+ },
+ {
+  "name": "Meins Deins",
+  "type": "thrift",
+  "neighborhood": "Josefstadt (8th)",
+  "address": "Piaristengasse 5-7, 1080 Vienna",
+  "lat": 48.206936,
+  "lng": 16.351011,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop on Piaristengasse.",
+  "instagram": null,
+  "website": "http://www.meins-deins.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-078"
+ },
+ {
+  "name": "Boutique Charm",
+  "type": "consignment",
+  "neighborhood": "Josefstadt (8th)",
+  "address": "JOSEFSTÄDTER STRAßE 11, 1080 Vienna",
+  "lat": 48.209213,
+  "lng": 16.352915,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand boutique on Josefstaedter Strasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-079"
+ },
+ {
+  "name": "Marlo Vintage",
+  "type": "vintage",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Währinger Str. 27, 1090 Vienna",
+  "lat": 48.219906,
+  "lng": 16.35639,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage and secondhand on Waehringer Strasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-080"
+ },
+ {
+  "name": "Second Time Around",
+  "type": "consignment",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Althanstraße 17, 1090 Vienna",
+  "lat": 48.227676,
+  "lng": 16.359917,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand boutique near Franz-Josefs-Bahnhof.",
+  "instagram": null,
+  "website": "http://secondhandboutique.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-081"
+ },
+ {
+  "name": "Tandlas",
+  "type": "thrift",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Währinger Str. 76/1, 1090 Vienna",
+  "lat": 48.22406,
+  "lng": 16.35079,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "bric-a-brac"
+  ],
+  "why": "Secondhand shop on Waehringer Strasse.",
+  "instagram": null,
+  "website": "http://Tandlas.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-082"
+ },
+ {
+  "name": "Vintage Fashion Porzellangasse",
+  "type": "vintage",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Porzellangasse 14/16, 1090 Vienna",
+  "lat": 48.219921,
+  "lng": 16.362019,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage clothes on Porzellangasse.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-083"
+ },
+ {
+  "name": "Catrinette",
+  "type": "vintage",
+  "neighborhood": "Alsergrund (9th)",
+  "address": "Porzellangasse 28, 1090 Vienna",
+  "lat": 48.221439,
+  "lng": 16.360823,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage shop on Porzellangasse.",
+  "instagram": null,
+  "website": "http://www.catrinette.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-084"
+ },
+ {
+  "name": "ETAR Selected Secondhand",
+  "type": "consignment",
+  "neighborhood": "Waehring (18th)",
+  "address": "Währinger Str. 156, 1180 Vienna",
+  "lat": 48.228024,
+  "lng": 16.337675,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "selected"
+  ],
+  "why": "Selected secondhand near Holy Garbage.",
+  "instagram": null,
+  "website": "http://www.etar.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-085"
+ },
+ {
+  "name": "King Second Hand",
+  "type": "thrift",
+  "neighborhood": "Brigittenau (20th)",
+  "address": "Traisengasse 21, 1200 Vienna",
+  "lat": 48.236267,
+  "lng": 16.38875,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop in Brigittenau.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-086"
+ },
+ {
+  "name": "Lok Couture",
+  "type": "vintage",
+  "neighborhood": "Rudolfsheim (15th)",
+  "address": "MARIAHILFER STRAßE 187, 1150 Vienna",
+  "lat": 48.191483,
+  "lng": 16.331392,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand fashion on outer Mariahilfer Strasse.",
+  "instagram": null,
+  "website": "https://lok-couture.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-087"
+ },
+ {
+  "name": "Saecondhaend",
+  "type": "thrift",
+  "neighborhood": "Rudolfsheim (15th)",
+  "address": "Reindorfgasse 32, 1150 Vienna",
+  "lat": 48.18988,
+  "lng": 16.330517,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop on Reindorfgasse.",
+  "instagram": null,
+  "website": "http://www.saecondhaend.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-088"
+ },
+ {
+  "name": "Used Products Wien",
+  "type": "thrift",
+  "neighborhood": "Favoriten (10th)",
+  "address": "Quellenstraße 92, 1100 Vienna",
+  "lat": 48.175976,
+  "lng": 16.371578,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain",
+   "electronics"
+  ],
+  "why": "Secondhand chain store in Favoriten.",
+  "instagram": null,
+  "website": "https://www.usedproducts.com/osterreich",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-089"
+ },
+ {
+  "name": "Aus 2. Hand",
+  "type": "thrift",
+  "neighborhood": "Favoriten (10th)",
+  "address": "GUDRUNSTRAßE 164, 1100 Vienna",
+  "lat": 48.178867,
+  "lng": 16.366892,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop on Gudrunstrasse (Aus 2. Hand).",
+  "instagram": null,
+  "website": "http://www.aus-zweiter-hand.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-090"
+ },
+ {
+  "name": "Lieblingskasterl",
+  "type": "thrift",
+  "neighborhood": "Liesing (23rd)",
+  "address": "Breitenfurter Str. 359, 1230 Vienna",
+  "lat": 48.139297,
+  "lng": 16.289968,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand clothing out in Liesing.",
+  "instagram": null,
+  "website": "https://www.lieblingskasterl.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-091"
+ },
+ {
+  "name": "Second Hand Glamour",
+  "type": "consignment",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Fleischmarkt 17, 1010 Vienna",
+  "lat": 48.210545,
+  "lng": 16.377747,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "designer"
+  ],
+  "why": "Designer secondhand on Fleischmarkt.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-092"
+ },
+ {
+  "name": "Why Not Vintage",
+  "type": "vintage",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Goldschmiedgasse 7A, 1010 Vienna",
+  "lat": 48.208942,
+  "lng": 16.370558,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "designer"
+  ],
+  "why": "Vintage near Stephansplatz.",
+  "instagram": null,
+  "website": "http://www.whynotvintage.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-093"
+ },
+ {
+  "name": "Designers Breeze",
+  "type": "consignment",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Dr.-Karl-Lueger-Platz 4B, 1010 Vienna",
+  "lat": 48.208138,
+  "lng": 16.379156,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "designer"
+  ],
+  "why": "Designer secondhand at Dr.-Karl-Lueger-Platz.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-094"
+ },
+ {
+  "name": "Antique Market Am Hof",
+  "type": "flea",
+  "neighborhood": "Innere Stadt (1st)",
+  "address": "Am Hof, 1010 Wien, Österreich,  Vienna",
+  "lat": 48.210918,
+  "lng": 16.367664,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "books"
+  ],
+  "why": "Antique and book market on the Am Hof square.",
+  "instagram": null,
+  "website": "http://www.antikmarkt-hof.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": "Check dates (seasonal)",
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-095"
+ },
+ {
+  "name": "Fasanplatz Flea Market",
+  "type": "flea",
+  "neighborhood": "Landstrasse (3rd)",
+  "address": "Fasanplatz, 1030 Vienna",
+  "lat": 48.194111,
+  "lng": 16.386808,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "neighborhood"
+  ],
+  "why": "Neighborhood flea on Fasanplatz.",
+  "instagram": null,
+  "website": "http://www.fasanmarkt.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": "Check dates",
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-096"
+ },
+ {
+  "name": "Flea Market 11",
+  "type": "flea",
+  "neighborhood": "Simmering (11th)",
+  "address": "Landwehrstraße 6, 1110 Vienna",
+  "lat": 48.16898,
+  "lng": 16.472195,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Flea market hall in Simmering.",
+  "instagram": null,
+  "website": "http://www.flohmarkt-elf.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-097"
+ },
+ {
+  "name": "Riesenflohmarkt Floridsdorf",
+  "type": "flea",
+  "neighborhood": "Floridsdorf (21st)",
+  "address": "ANGERER STRAßE 14, 1210 Vienna",
+  "lat": 48.258694,
+  "lng": 16.401747,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "huge"
+  ],
+  "why": "Large flea market in Floridsdorf.",
+  "instagram": null,
+  "website": "https://riesenflohmarkt.wien/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-098"
+ },
+ {
+  "name": "All-Weather Flea Market Wagramer Strasse",
+  "type": "flea",
+  "neighborhood": "Donaustadt (22nd)",
+  "address": "Wagramer Straße 246, 1220 Vienna",
+  "lat": 48.26572,
+  "lng": 16.453098,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "indoor"
+  ],
+  "why": "All-weather flea market on Wagramer Strasse.",
+  "instagram": null,
+  "website": "http://www.flohmarkt.at/flohmaerkte/wien/veranstaltung/flohmarkt-wien-22-wagramerstrasse",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-099"
+ },
+ {
+  "name": "Fabric Flea Market",
+  "type": "flea",
+  "neighborhood": "Wieden (4th)",
+  "address": "Belvederegasse 35, 1040 Vienna",
+  "lat": 48.190933,
+  "lng": 16.37501,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "fabric",
+   "sewing"
+  ],
+  "why": "Fabric and sewing flea market.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-100"
+ },
+ {
+  "name": "Alter Schmuck Hietzing – Mag Ulrike Kotzina",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "HIETZINGER HAUPTSTRAßE 6, 1130 Vienna",
+  "lat": 48.187283,
+  "lng": 16.302826,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://alterschmuck.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-101"
+ },
+ {
+  "name": "Die Möbelei",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Sparkassaplatz 3, 1150 Vienna",
+  "lat": 48.186626,
+  "lng": 16.331558,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.diemoebelei.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-102"
+ },
+ {
+  "name": "Kica Jugendstil",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "SECHSHAUSER STRAßE 40, 1150 Vienna",
+  "lat": 48.18816,
+  "lng": 16.333122,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.kica-jugendstil.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-103"
+ },
+ {
+  "name": "Atelier Pskn",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Siebertgasse 36, 1120 Vienna",
+  "lat": 48.182114,
+  "lng": 16.344942,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-104"
+ },
+ {
+  "name": "Vintage Atelier",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "BAUMGARTENSTRAßE 34, 1140 Vienna",
+  "lat": 48.194073,
+  "lng": 16.282677,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-105"
+ },
+ {
+  "name": "Stil- und Antikhandel & Antikmöbel, Altwaren und Antiquitäten in Wien",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Hernalser Hauptstraße 89, 1170 Vienna",
+  "lat": 48.218594,
+  "lng": 16.32778,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.stilundantikmoebel.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-106"
+ },
+ {
+  "name": "Ansa Voir - Fine Arts And Furniture",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Herbststraße 3, 1160 Vienna",
+  "lat": 48.205307,
+  "lng": 16.33592,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.ansavoir.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-107"
+ },
+ {
+  "name": "Die Glasfabrik",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Felberstraße 3, 1150 Vienna",
+  "lat": 48.197201,
+  "lng": 16.334789,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.dieglasfabrik.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-108"
+ },
+ {
+  "name": "Antiquariat Bücher Ernst",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Gumpendorfer Straße 84, 1060 Vienna",
+  "lat": 48.193001,
+  "lng": 16.349047,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.buecher-ernst.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-109"
+ },
+ {
+  "name": "Continis",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Kirchengasse 19, 1070 Vienna",
+  "lat": 48.20171,
+  "lng": 16.351778,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://continisonline.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-110"
+ },
+ {
+  "name": "Ramsch & Rosen",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Neubaugasse 15, 1070 Vienna",
+  "lat": 48.2001,
+  "lng": 16.349264,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.lichterloh.com/25",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-111"
+ },
+ {
+  "name": "Antiquitäten Brune",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Westbahnstraße 8, 1070 Vienna",
+  "lat": 48.201923,
+  "lng": 16.347658,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antiquitaeten-brune.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-112"
+ },
+ {
+  "name": "Antico Kuriosoitätenkabinett",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Burggasse 63, 1070 Vienna",
+  "lat": 48.204113,
+  "lng": 16.349375,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-113"
+ },
+ {
+  "name": "HuKo Altwaren",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Josefstädter Str. 57, 1080 Vienna",
+  "lat": 48.210052,
+  "lng": 16.345976,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.huko.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-114"
+ },
+ {
+  "name": "Antiquariat Inlibris Gilhofer Nfg Gmbh",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "RATHAUSSTRAßE 19, 1010 Vienna",
+  "lat": 48.213768,
+  "lng": 16.357044,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://inlibris.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-115"
+ },
+ {
+  "name": "Antik Keller Matschnigs",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Liebiggasse 4, 1010 Vienna",
+  "lat": 48.213451,
+  "lng": 16.358395,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antikkeller.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-116"
+ },
+ {
+  "name": "Eduard Brandl Antiquitäten und Kunst",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Palais Ferstel Einkaufspassage, Freyung 2, 1010 Vienna",
+  "lat": 48.211281,
+  "lng": 16.365746,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://wiener-bronzen.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-117"
+ },
+ {
+  "name": "Kabulshop",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Herrengasse 6, 1010 Vienna",
+  "lat": 48.208813,
+  "lng": 16.36657,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.kabulshop.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-118"
+ },
+ {
+  "name": "Ikonen Mautner",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Herrengasse 2-4, 1010 Vienna",
+  "lat": 48.208382,
+  "lng": 16.366541,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.ikonen-mautner.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-119"
+ },
+ {
+  "name": "Antiquariat Burgverlag BuchhandelsgesmbH",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Burgring 3/+ Hausnr. 3, 1010 Vienna",
+  "lat": 48.203625,
+  "lng": 16.363756,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.burgverlag.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-120"
+ },
+ {
+  "name": "Antiquitäten Altwaren Billy",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Schleifmühlgasse 20, 1040 Vienna",
+  "lat": 48.198223,
+  "lng": 16.364286,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-121"
+ },
+ {
+  "name": "Bananas",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Kettenbrückengasse 15, 1050 Vienna",
+  "lat": 48.195625,
+  "lng": 16.359873,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.bananas.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-122"
+ },
+ {
+  "name": "Vintage M7",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "WIEDNER HAUPTSTRAßE 17, 1040 Vienna",
+  "lat": 48.196804,
+  "lng": 16.367647,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://vintag-m7.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-123"
+ },
+ {
+  "name": "Peter Kulcsar Antiquitätenhandel",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Spiegelgasse 19, 1010 Vienna",
+  "lat": 48.206348,
+  "lng": 16.369535,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.kulcsar.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-124"
+ },
+ {
+  "name": "Antikantik",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Spiegelgasse 12, 1010 Vienna",
+  "lat": 48.206741,
+  "lng": 16.369606,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-125"
+ },
+ {
+  "name": "Kirsch Antiquitäten - Goldankauf, Schmuck und mehr",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Plankengasse 4, 1010 Vienna",
+  "lat": 48.206432,
+  "lng": 16.370092,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antik-wien.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-126"
+ },
+ {
+  "name": "City-Antik Oliver Hunter",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Stallburggasse 4, 1010 Vienna",
+  "lat": 48.207432,
+  "lng": 16.368179,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.city-antik.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-127"
+ },
+ {
+  "name": "Wissenschaftliches Kabinett",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Spiegelgasse 23, 1010 Vienna",
+  "lat": 48.205959,
+  "lng": 16.369194,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.wisskab.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-128"
+ },
+ {
+  "name": "Hans Miedler Fine Art",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Josefsplatz 5, 1010 Vienna",
+  "lat": 48.206615,
+  "lng": 16.367626,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.hansmiedler.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-129"
+ },
+ {
+  "name": "English Antiques",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Landskrongasse 10, 1010 Vienna",
+  "lat": 48.210876,
+  "lng": 16.371927,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-130"
+ },
+ {
+  "name": "Vienna Unique",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Petersplatz 8, 1010 Vienna",
+  "lat": 48.209755,
+  "lng": 16.369938,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-131"
+ },
+ {
+  "name": "Art Nouveau Art Deco Inh Renate Doringer-millich",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Wollzeile 22, 1010 Vienna",
+  "lat": 48.208168,
+  "lng": 16.376604,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.millich-art.com",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-132"
+ },
+ {
+  "name": "Antiquitäten Dieter Edler",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Singerstraße 26a, 1010 Vienna",
+  "lat": 48.206371,
+  "lng": 16.375637,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://antiquitaeten.ws/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-133"
+ },
+ {
+  "name": "Aichinger, Bernhard & Comp.",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Weihburggasse 16, 1010 Vienna",
+  "lat": 48.206081,
+  "lng": 16.374392,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.abc-wien.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-134"
+ },
+ {
+  "name": "Bücher Ernst am Stubentor",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Dr.-Karl-Lueger-Platz 3, 1010 Vienna",
+  "lat": 48.207569,
+  "lng": 16.379042,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.buecher-ernst.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-135"
+ },
+ {
+  "name": "Antikes Bringt Geld",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "LIECHTENSTEINSTRAßE 93, 1090 Vienna",
+  "lat": 48.226952,
+  "lng": 16.356279,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.antikesbringtgeld.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-136"
+ },
+ {
+  "name": "Peter Zährer",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "3 Sechsschimmelgasse, 1090 Vienna",
+  "lat": 48.225006,
+  "lng": 16.353962,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.historische-kacheloefen.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-137"
+ },
+ {
+  "name": "Antik-beschläge",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "HEINESTRAßE 27, 1020 Vienna",
+  "lat": 48.220207,
+  "lng": 16.386786,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://autoschluessel-wien.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-138"
+ },
+ {
+  "name": "Altwaren Heroes",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Boerhaavegasse 9, 1030 Vienna",
+  "lat": 48.196819,
+  "lng": 16.392559,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.altwarenheroes.at/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-139"
+ },
+ {
+  "name": "Kunst Und Antiquitäten Vetter",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Paracelsusgasse 8, 1030 Vienna",
+  "lat": 48.207123,
+  "lng": 16.394566,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.vetter-antiquitaeten.at/home.html",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-140"
+ },
+ {
+  "name": "Volkshilfe Würfel",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Scheydgasse 21-25, 1210 Vienna",
+  "lat": 48.285465,
+  "lng": 16.380022,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.volkshilfe-wuerfel.at",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Vienna",
+  "id": "vie-141"
  }
 ]

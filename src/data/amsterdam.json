@@ -146,34 +146,6 @@
   "city": "Amsterdam"
  },
  {
-  "name": "Zipper",
-  "type": "vintage",
-  "neighborhood": "Nine Streets",
-  "address": "Huidenstraat 7, 1016 ER Amsterdam",
-  "lat": 52.368748,
-  "lng": 4.885986,
-  "price": 2,
-  "hours": "Most days 11-18",
-  "tags": [
-   "denim",
-   "western",
-   "70s"
-  ],
-  "why": "Long-running vintage spot for jeans, leather and western shirts.",
-  "instagram": null,
-  "website": "http://www.zippervintageclothing.com/",
-  "sources": [
-   "Overture Maps"
-  ],
-  "source_links": [
-   "https://overturemaps.org"
-  ],
-  "recurring": null,
-  "verify": "Found in map data only this round; second shop listed at Haarlemmerstraat 8.",
-  "id": "ams-006",
-  "city": "Amsterdam"
- },
- {
   "name": "Time Machine",
   "type": "vintage",
   "neighborhood": "Centrum (Red Light District)",
@@ -1134,5 +1106,2554 @@
   "verify": null,
   "id": "ams-039",
   "city": "Amsterdam"
+ },
+ {
+  "name": "Ensō Vintage",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Elandsgracht 12H, 1016 TV Amsterdam",
+  "lat": 52.370213,
+  "lng": 4.88196,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "minimalist",
+   "designer",
+   "womenswear"
+  ],
+  "why": "Classic, minimalist designer pieces in a calm studio.",
+  "instagram": null,
+  "website": "https://ensovintage.com",
+  "sources": [
+   "Roadbook",
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/",
+   "https://www.bartsboekje.com/en/vintage-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-040"
+ },
+ {
+  "name": "Concrete Matter",
+  "type": "vintage",
+  "neighborhood": "Nine Streets",
+  "address": "Gasthuismolensteeg 12, 1016 AN Amsterdam",
+  "lat": 52.372334,
+  "lng": 4.887635,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "workwear",
+   "unisex",
+   "objects"
+  ],
+  "why": "Workwear and rugged vintage objects.",
+  "instagram": null,
+  "website": "https://concrete-matter.com/",
+  "sources": [
+   "Roadbook",
+   "Amsterdam Tourism 2026"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/",
+   "https://www.amsterdamtourism.org/amsterdam-vintage-shops/"
+  ],
+  "recurring": null,
+  "verify": "Second shop in map data at Haarlemmerdijk 127.",
+  "city": "Amsterdam",
+  "id": "ams-041"
+ },
+ {
+  "name": "Amsterdam Vintage Clothing (AVC)",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Prinsengracht 226, 1016 HD Amsterdam",
+  "lat": 52.372673,
+  "lng": 4.882579,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "Y2K",
+   "streetwear"
+  ],
+  "why": "Y2K and streetwear vintage on the canal.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Roadbook"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-042"
+ },
+ {
+  "name": "Mokum Vintage",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Rozengracht 25, 1016 LR Amsterdam",
+  "lat": 52.373524,
+  "lng": 4.881879,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "sneakers",
+   "streetwear"
+  ],
+  "why": "Vintage streetwear and rare trainers.",
+  "instagram": "mokum_vintage",
+  "website": null,
+  "sources": [
+   "Roadbook"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-043"
+ },
+ {
+  "name": "Lucille",
+  "type": "vintage",
+  "neighborhood": "De Pijp",
+  "address": "Van Woustraat 52H, 1073 LM Amsterdam",
+  "lat": 52.356133,
+  "lng": 4.9,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "upmarket",
+   "homeware"
+  ],
+  "why": "Upmarket women's vintage plus homeware.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Roadbook"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-044"
+ },
+ {
+  "name": "Ckx Studio",
+  "type": "vintage",
+  "neighborhood": "Centrum (Red Light District)",
+  "address": "Sint Annenstraat 6, 1012 HE Amsterdam",
+  "lat": 52.373783,
+  "lng": 4.896472,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "denim",
+   "reworked"
+  ],
+  "why": "Concept store for vintage and reworked denim.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Roadbook"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-045"
+ },
+ {
+  "name": "Salon Heleen Hulsmann",
+  "type": "consignment",
+  "neighborhood": "Oud-Zuid",
+  "address": "Jacob Obrechtstraat 18, 1071 KL Amsterdam",
+  "lat": 52.356606,
+  "lng": 4.874722,
+  "price": 3,
+  "hours": "Walk-in Fri-Sat; Mon-Thu by appointment",
+  "tags": [
+   "designer"
+  ],
+  "why": "Designer vintage salon.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Roadbook"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-046"
+ },
+ {
+  "name": "We Are Vintage West",
+  "type": "thrift",
+  "neighborhood": "Oud-West",
+  "address": "Kinkerstraat 193, 1053 DR Amsterdam",
+  "lat": 52.36562,
+  "lng": 4.866676,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kilo sale"
+  ],
+  "why": "Pay-by-kilo vintage with good quality.",
+  "instagram": "wearevintagenl",
+  "website": "http://wearevintage.nl/",
+  "sources": [
+   "Salt in our Hair"
+  ],
+  "source_links": [
+   "https://www.saltinourhair.com/netherlands/vintage-stores-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-047"
+ },
+ {
+  "name": "We Are Vintage Oost",
+  "type": "thrift",
+  "neighborhood": "Oost",
+  "address": "Eerste van Swindenstraat 43, 1093 EV Amsterdam",
+  "lat": 52.362267,
+  "lng": 4.924875,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kilo sale"
+  ],
+  "why": "Second kilo shop near the Dappermarkt.",
+  "instagram": "wearevintagenl",
+  "website": "http://wearevintage.nl/",
+  "sources": [
+   "Salt in our Hair"
+  ],
+  "source_links": [
+   "https://www.saltinourhair.com/netherlands/vintage-stores-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-048"
+ },
+ {
+  "name": "Marbles Vintage Haarlemmerdijk",
+  "type": "vintage",
+  "neighborhood": "Haarlemmerbuurt",
+  "address": "Haarlemmerdijk 64, 1013 JE Amsterdam",
+  "lat": 52.382572,
+  "lng": 4.887533,
+  "price": 2,
+  "hours": "Daily",
+  "tags": [
+   "90s",
+   "sportswear"
+  ],
+  "why": "Third Marbles, full racks of retro pieces.",
+  "instagram": "marblesvintage",
+  "website": null,
+  "sources": [
+   "Roadbook",
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://roadbook.com/amsterdam/city-guide/best-vintage-shops-amsterdam/",
+   "https://www.bartsboekje.com/en/vintage-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-049"
+ },
+ {
+  "name": "Marbles Vintage Staalstraat",
+  "type": "vintage",
+  "neighborhood": "Centrum (Waterlooplein)",
+  "address": "Staalstraat 30, 1011 JM Amsterdam",
+  "lat": 52.368107,
+  "lng": 4.898268,
+  "price": 2,
+  "hours": "Daily",
+  "tags": [
+   "90s"
+  ],
+  "why": "Marbles branch near Waterlooplein.",
+  "instagram": "marblesvintage",
+  "website": null,
+  "sources": [
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://www.bartsboekje.com/en/vintage-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-050"
+ },
+ {
+  "name": "Episode Spuistraat",
+  "type": "vintage",
+  "neighborhood": "Centrum",
+  "address": "Spuistraat 96, Amsterdam",
+  "lat": 52.375145,
+  "lng": 4.890955,
+  "price": 2,
+  "hours": "Daily",
+  "tags": [
+   "chain"
+  ],
+  "why": "Fourth central Episode.",
+  "instagram": null,
+  "website": "https://episode.eu",
+  "sources": [
+   "Salt in our Hair"
+  ],
+  "source_links": [
+   "https://www.saltinourhair.com/netherlands/vintage-stores-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-051"
+ },
+ {
+  "name": "Bij Ons Vintage Nieuwezijds",
+  "type": "vintage",
+  "neighborhood": "Centrum",
+  "address": "Nieuwezijds Voorburgwal 150, 1012 SJ Amsterdam",
+  "lat": 52.374737,
+  "lng": 4.891278,
+  "price": 2,
+  "hours": "Most days 11-18",
+  "tags": [
+   "sorted by color",
+   "Levi's"
+  ],
+  "why": "Second Bij Ons, sorted by color.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Salt in our Hair"
+  ],
+  "source_links": [
+   "https://www.saltinourhair.com/netherlands/vintage-stores-amsterdam"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-052"
+ },
+ {
+  "name": "Kringloop Kerkstraat",
+  "type": "thrift",
+  "neighborhood": "Grachtengordel",
+  "address": "Kerkstraat 354, 1017 JA Amsterdam",
+  "lat": 52.36301,
+  "lng": 4.899461,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "central",
+   "cheap"
+  ],
+  "why": "Small, cramped and cheap thrift near Utrechtsestraat.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://www.bartsboekje.com/en/kringloopwinkels-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-053"
+ },
+ {
+  "name": "Kringloop Kerk en Buurt",
+  "type": "charity",
+  "neighborhood": "Westerpark",
+  "address": "De Wittenkade 111, 1052 AG Amsterdam",
+  "lat": 52.382725,
+  "lng": 4.876971,
+  "price": 1,
+  "hours": "Weekdays (closed weekends)",
+  "tags": [
+   "volunteer run"
+  ],
+  "why": "Friendly volunteer-run thrift near Westerpark.",
+  "instagram": null,
+  "website": "http://www.kerkenbuurtwesterpark.nl/",
+  "sources": [
+   "Bart's Boekje"
+  ],
+  "source_links": [
+   "https://www.bartsboekje.com/en/kringloopwinkels-amsterdam/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Amsterdam",
+  "id": "ams-054"
+ },
+ {
+  "name": "Zipper",
+  "type": "vintage",
+  "neighborhood": "Nine Streets",
+  "address": "Huidenstraat 7, 1016 ER Amsterdam",
+  "lat": 52.368748,
+  "lng": 4.885986,
+  "price": 2,
+  "hours": "Most days 11-18",
+  "tags": [
+   "denim",
+   "western",
+   "70s"
+  ],
+  "why": "Long-running vintage spot for jeans, leather and western shirts.",
+  "instagram": null,
+  "website": "http://www.zippervintageclothing.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in map data only this round; second shop listed at Haarlemmerstraat 8.",
+  "id": "ams-006",
+  "city": "Amsterdam"
+ },
+ {
+  "name": "Relove Exchange",
+  "type": "consignment",
+  "neighborhood": "De Pijp",
+  "address": "Ferdinand Bolstraat 110, 1072 LP Amsterdam",
+  "lat": 52.353699,
+  "lng": 4.890603,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "swap",
+   "resale"
+  ],
+  "why": "Resale and exchange shop on Ferdinand Bolstraat.",
+  "instagram": null,
+  "website": "http://www.relovexchange.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-055"
+ },
+ {
+  "name": "Thrift Shop Amsterdam",
+  "type": "thrift",
+  "neighborhood": "De Pijp",
+  "address": "Ferdinand Bolstraat 145, 1072 LH Amsterdam",
+  "lat": 52.351593,
+  "lng": 4.891572,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Thrift shop in De Pijp (featured by Your Little Black Book).",
+  "instagram": null,
+  "website": "http://www.thriftshopamsterdam.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-056"
+ },
+ {
+  "name": "ByDanie Designer Vintage",
+  "type": "consignment",
+  "neighborhood": "Oud-Zuid",
+  "address": "Cornelis Schuytstraat 45, 1071 JG Amsterdam",
+  "lat": 52.354305,
+  "lng": 4.8721,
+  "price": 3,
+  "hours": "Check before going",
+  "tags": [
+   "designer"
+  ],
+  "why": "Designer vintage on Cornelis Schuytstraat.",
+  "instagram": null,
+  "website": "http://www.bydanie.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-057"
+ },
+ {
+  "name": "Tinus Vintage",
+  "type": "vintage",
+  "neighborhood": "Oud-Zuid",
+  "address": "Schinkelkade 30, 1075 VJ Amsterdam",
+  "lat": 52.352161,
+  "lng": 4.853246,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Schinkelkade.",
+  "instagram": null,
+  "website": "http://www.tinusvintage.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-058"
+ },
+ {
+  "name": "Hoppa",
+  "type": "thrift",
+  "neighborhood": "De Pijp",
+  "address": "Van Woustraat 234, 1073 NC Amsterdam",
+  "lat": 52.349483,
+  "lng": 4.903858,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kringloop"
+  ],
+  "why": "Kringloop thrift on Van Woustraat.",
+  "instagram": null,
+  "website": "http://www.hoppakringloop.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-059"
+ },
+ {
+  "name": "Quinnie's",
+  "type": "thrift",
+  "neighborhood": "Rivierenbuurt",
+  "address": "Rijnstraat 179, 1079 HD Amsterdam",
+  "lat": 52.342232,
+  "lng": 4.906891,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop on Rijnstraat.",
+  "instagram": null,
+  "website": "http://www.quinnies.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-060"
+ },
+ {
+  "name": "Helly Secondhand",
+  "type": "thrift",
+  "neighborhood": "Oost",
+  "address": "Linnaeusstraat 56, 1092 CM Amsterdam",
+  "lat": 52.35722,
+  "lng": 4.926806,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand clothing on Linnaeusstraat.",
+  "instagram": null,
+  "website": "http://www.zorasecondhand.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-061"
+ },
+ {
+  "name": "Heelphil",
+  "type": "thrift",
+  "neighborhood": "Oost",
+  "address": "Eerste Oosterparkstraat 88, 1091 Amsterdam",
+  "lat": 52.358238,
+  "lng": 4.916142,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop near Oosterpark.",
+  "instagram": null,
+  "website": "http://www.heelphil.com",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-062"
+ },
+ {
+  "name": "NourShop",
+  "type": "charity",
+  "neighborhood": "Indische Buurt (Oost)",
+  "address": "Javastraat 70H, 1094 HL Amsterdam",
+  "lat": 52.363636,
+  "lng": 4.934542,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop on Javastraat.",
+  "instagram": null,
+  "website": "http://Nourshop.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-063"
+ },
+ {
+  "name": "Vintage of the Future",
+  "type": "vintage",
+  "neighborhood": "Oostelijke Eilanden",
+  "address": "Czaar Peterstraat 91, 1018 PD Amsterdam",
+  "lat": 52.370205,
+  "lng": 4.929333,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Czaar Peterstraat.",
+  "instagram": null,
+  "website": "http://www.vintageofthefuture.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-064"
+ },
+ {
+  "name": "The Vintage People & Army Lovers",
+  "type": "vintage",
+  "neighborhood": "Centrum (Nieuwmarkt)",
+  "address": "Geldersekade 37, 1011 EJ Amsterdam",
+  "lat": 52.375351,
+  "lng": 4.902372,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "military"
+  ],
+  "why": "Army surplus and vintage near Nieuwmarkt.",
+  "instagram": null,
+  "website": "http://www.thevintagepeople.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-065"
+ },
+ {
+  "name": "Used Products Centrum",
+  "type": "thrift",
+  "neighborhood": "Centrum",
+  "address": "Prins Hendrikkade 176, 1011 TC Amsterdam",
+  "lat": 52.371674,
+  "lng": 4.910109,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain",
+   "electronics"
+  ],
+  "why": "Secondhand chain store by Centraal.",
+  "instagram": null,
+  "website": "http://www.usedproducts.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-066"
+ },
+ {
+  "name": "Used Products West",
+  "type": "thrift",
+  "neighborhood": "Oud-West",
+  "address": "Kinkerstraat 155, 1053 DN Amsterdam",
+  "lat": 52.366013,
+  "lng": 4.868231,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain"
+  ],
+  "why": "Secondhand chain on Kinkerstraat.",
+  "instagram": null,
+  "website": "http://www.usedproductsamsterdamwest.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-067"
+ },
+ {
+  "name": "Tutti Frutti",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "Bilderdijkstraat 147, 1053 KN Amsterdam",
+  "lat": 52.368351,
+  "lng": 4.871627,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Bilderdijkstraat.",
+  "instagram": null,
+  "website": "https://www.tutti-frutti.store/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-068"
+ },
+ {
+  "name": "Trekkemaan",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "Bilderdijkstraat 165 D, 1053 KP Amsterdam",
+  "lat": 52.367676,
+  "lng": 4.871919,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand clothing on Bilderdijkstraat.",
+  "instagram": null,
+  "website": "http://www.trekkemaan.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-069"
+ },
+ {
+  "name": "Old West",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "De Clercqstraat 63, 1053 AD Amsterdam",
+  "lat": 52.37064,
+  "lng": 4.869453,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on De Clercqstraat.",
+  "instagram": null,
+  "website": "http://www.oldwestamsterdam.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-070"
+ },
+ {
+  "name": "Karma Karma",
+  "type": "thrift",
+  "neighborhood": "Oud-West",
+  "address": "Admiraal de Ruijterweg 11, 1057 JT Amsterdam",
+  "lat": 52.370277,
+  "lng": 4.864232,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand on Admiraal de Ruijterweg.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-071"
+ },
+ {
+  "name": "Meijken",
+  "type": "vintage",
+  "neighborhood": "Oud-West",
+  "address": "Overtoom 532, 1054 LL Amsterdam",
+  "lat": 52.358673,
+  "lng": 4.858253,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand clothing on Overtoom.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-072"
+ },
+ {
+  "name": "Sharing Stories",
+  "type": "vintage",
+  "neighborhood": "Nieuw-West",
+  "address": "Warmondstraat 198h, 1058 LC Amsterdam",
+  "lat": 52.352299,
+  "lng": 4.84933,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Warmondstraat.",
+  "instagram": null,
+  "website": "http://Www.sharingstoriesvintage.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-073"
+ },
+ {
+  "name": "Opnieuw",
+  "type": "thrift",
+  "neighborhood": "Nieuw-West",
+  "address": "Burgemeester Vening Meineszlaan 64, 1063 EC Amsterdam",
+  "lat": 52.383057,
+  "lng": 4.832781,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand shop in Slotervaart.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-074"
+ },
+ {
+  "name": "Used Products Osdorp",
+  "type": "thrift",
+  "neighborhood": "Nieuw-West",
+  "address": "Tussenmeer 209, 1069 DN Amsterdam",
+  "lat": 52.357227,
+  "lng": 4.796146,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain"
+  ],
+  "why": "Secondhand chain in Osdorp.",
+  "instagram": null,
+  "website": "https://www.usedproductsamsterdamosdorp.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-075"
+ },
+ {
+  "name": "RataPlan Van Slingelandtstraat",
+  "type": "thrift",
+  "neighborhood": "Westerpark",
+  "address": "Generatorstraat 10, 1014 AT Amsterdam",
+  "lat": 52.394638,
+  "lng": 4.851401,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "furniture"
+  ],
+  "why": "RataPlan thrift on Van Slingelandtstraat.",
+  "instagram": null,
+  "website": "https://rataplan.nl/rataplan-kringloopwinkels/kringloopwinkels-rataplan-amsterdam/rataplan-generatorstraat/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-076"
+ },
+ {
+  "name": "RataPlan Willem Roelofsstraat",
+  "type": "thrift",
+  "neighborhood": "Nieuw-West",
+  "address": "Willem Roelofsstraat 5, 1062 Amsterdam",
+  "lat": 52.363354,
+  "lng": 4.836065,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "furniture"
+  ],
+  "why": "RataPlan thrift in Nieuw-West.",
+  "instagram": null,
+  "website": "http://rataplan.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-077"
+ },
+ {
+  "name": "Mooizo Jordaan",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Nieuwe Leliestraat 32, 1015 SR Amsterdam",
+  "lat": 52.375774,
+  "lng": 4.882764,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Secondhand in the Jordaan.",
+  "instagram": null,
+  "website": "http://www.mooizo-jordaan.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-078"
+ },
+ {
+  "name": "Reverse Studio",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Eerste Boomdwarsstraat 2hs, 1015 NC Amsterdam",
+  "lat": 52.379482,
+  "lng": 4.884524,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage studio in the Jordaan.",
+  "instagram": null,
+  "website": "http://www.reverseamsterdam.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-079"
+ },
+ {
+  "name": "De Vintagedetective",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Prinsenstraat 4, 1015 DC Amsterdam",
+  "lat": 52.377735,
+  "lng": 4.887412,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage shop on Prinsenstraat.",
+  "instagram": null,
+  "website": "http://www.devintagedetective.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-080"
+ },
+ {
+  "name": "Gimme Glitter",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Herenstraat 19, 1015 BZ Amsterdam",
+  "lat": 52.377136,
+  "lng": 4.888769,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Herenstraat.",
+  "instagram": null,
+  "website": "https://gimme-glitter.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-081"
+ },
+ {
+  "name": "Petticoat",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Lindengracht 99, 1015 KD Amsterdam",
+  "lat": 52.380013,
+  "lng": 4.884515,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "dresses"
+  ],
+  "why": "Vintage on Lindengracht.",
+  "instagram": null,
+  "website": "http://www.petticoatamsterdam.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-082"
+ },
+ {
+  "name": "Tut & Hola",
+  "type": "vintage",
+  "neighborhood": "Jordaan",
+  "address": "Korsjespoortsteeg 2, 1015 AR Amsterdam",
+  "lat": 52.377228,
+  "lng": 4.891662,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Korsjespoortsteeg.",
+  "instagram": null,
+  "website": "http://www.tut-en-hola.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-083"
+ },
+ {
+  "name": "Cream Amsterdam",
+  "type": "vintage",
+  "neighborhood": "Centrum",
+  "address": "Spuistraat 74A, 1012 TW Amsterdam",
+  "lat": 52.375713,
+  "lng": 4.89171,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Spuistraat.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-084"
+ },
+ {
+  "name": "Gotane Vintage",
+  "type": "vintage",
+  "neighborhood": "Grachtengordel",
+  "address": "Prinsengracht 769, 1017 JZ Amsterdam",
+  "lat": 52.363689,
+  "lng": 4.88712,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Prinsengracht.",
+  "instagram": null,
+  "website": "https://gotane.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-085"
+ },
+ {
+  "name": "NYN Vintage",
+  "type": "vintage",
+  "neighborhood": "Grachtengordel",
+  "address": "Utrechtsestraat 106 H, 1017 VS Amsterdam",
+  "lat": 52.361855,
+  "lng": 4.898948,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Utrechtsestraat.",
+  "instagram": null,
+  "website": "https://www.nynvintage.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-086"
+ },
+ {
+  "name": "Mooi",
+  "type": "consignment",
+  "neighborhood": "Rivierenbuurt",
+  "address": "Scheldestraat 58, 1078 GM Amsterdam",
+  "lat": 52.345947,
+  "lng": 4.890718,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "designer",
+   "high street"
+  ],
+  "why": "Designer bags plus secondhand high-street on Scheldestraat.",
+  "instagram": null,
+  "website": "http://www.mooi2hk.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-087"
+ },
+ {
+  "name": "Ziggy + Lucy",
+  "type": "vintage",
+  "neighborhood": "De Pijp",
+  "address": "Sint Willibrordusstraat 58M, 1073 VD Amsterdam",
+  "lat": 52.354099,
+  "lng": 4.90055,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage in De Pijp.",
+  "instagram": null,
+  "website": "http://www.ziggyenlucy.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-088"
+ },
+ {
+  "name": "Vintagediva Albert Cuyp",
+  "type": "vintage",
+  "neighborhood": "De Pijp",
+  "address": "Albert Cuypstraat 201, 1073 Amsterdam",
+  "lat": 52.355785,
+  "lng": 4.895254,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on the Albert Cuyp street.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-089"
+ },
+ {
+  "name": "Sixtyten Vintage",
+  "type": "vintage",
+  "neighborhood": "Oost",
+  "address": "H.J.E. Wenckebachweg 77, 1096 AL Amsterdam",
+  "lat": 52.338703,
+  "lng": 4.92725,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Wenckebachweg.",
+  "instagram": null,
+  "website": "http://www.sixtyten.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-090"
+ },
+ {
+  "name": "Fifty Fifty Vintage",
+  "type": "vintage",
+  "neighborhood": "Science Park (Oost)",
+  "address": "Christiaan Huygensplein 25, 1098 RA Amsterdam",
+  "lat": 52.34972,
+  "lng": 4.938831,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage in Watergraafsmeer.",
+  "instagram": null,
+  "website": "https://www.fiftyfiftyvintage.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-091"
+ },
+ {
+  "name": "Rookie",
+  "type": "vintage",
+  "neighborhood": "Noord",
+  "address": "Van der Pekstraat 101, 1031 CV Amsterdam",
+  "lat": 52.389988,
+  "lng": 4.910252,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Vintage on Van der Pekstraat.",
+  "instagram": null,
+  "website": "http://www.rookieamsterdam.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-092"
+ },
+ {
+  "name": "Mooi Mens",
+  "type": "vintage",
+  "neighborhood": "Noord",
+  "address": "Parlevinker 12b, 1034 PZ Amsterdam",
+  "lat": 52.411476,
+  "lng": 4.921715,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "retro"
+  ],
+  "why": "Retro and vintage in Noord.",
+  "instagram": null,
+  "website": "https://www.mooimens.amsterdam/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-093"
+ },
+ {
+  "name": "Kringloop Re-circle",
+  "type": "thrift",
+  "neighborhood": "Noord",
+  "address": "Buikslotermeerplein 319, 1025 XE Amsterdam",
+  "lat": 52.398544,
+  "lng": 4.940468,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Thrift on Buikslotermeerplein.",
+  "instagram": null,
+  "website": "https://www.re-circle.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-094"
+ },
+ {
+  "name": "Used Products Noord",
+  "type": "thrift",
+  "neighborhood": "Noord",
+  "address": "Buikslotermeerplein 142, 1025 EZ Amsterdam",
+  "lat": 52.398712,
+  "lng": 4.935265,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "chain"
+  ],
+  "why": "Secondhand chain in Noord.",
+  "instagram": null,
+  "website": "http://www.usedproductsamsterdamnoord.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-095"
+ },
+ {
+  "name": "Kringloop De Lokatie Buikslotermeerplein",
+  "type": "thrift",
+  "neighborhood": "Noord",
+  "address": "Buikslotermeerplein 2-10, 1025 EV Amsterdam",
+  "lat": 52.399574,
+  "lng": 4.934742,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "furniture"
+  ],
+  "why": "Third De Lokatie on Buikslotermeerplein.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-096"
+ },
+ {
+  "name": "The Circulair Shop",
+  "type": "thrift",
+  "neighborhood": "Westpoort",
+  "address": "Kwadrantweg 11, 1042 AG Amsterdam",
+  "lat": 52.399975,
+  "lng": 4.826986,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [],
+  "why": "Circular secondhand shop in the western port area.",
+  "instagram": null,
+  "website": "http://www.thecirculairshop.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-097"
+ },
+ {
+  "name": "Sunday Market",
+  "type": "market",
+  "neighborhood": "Westerpark",
+  "address": "Westergasfabriek, Haarlemmerweg 10, 1014 BE Amsterdam",
+  "lat": 52.385963,
+  "lng": 4.87205,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "makers",
+   "vintage"
+  ],
+  "why": "Monthly Sunday makers and vintage market at Westergasfabriek.",
+  "instagram": null,
+  "website": "http://www.sundaymarket.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": "One Sunday a month (check site)",
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-098"
+ },
+ {
+  "name": "Lapjesmarkt",
+  "type": "flea",
+  "neighborhood": "Jordaan",
+  "address": "Westerstraat between Noordermarkt and Lijnbaansgracht,  Amsterdam",
+  "lat": 52.378754,
+  "lng": 4.881155,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "textiles"
+  ],
+  "why": "Monday textile and flea market on Westerstraat.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": "Monday mornings",
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-099"
+ },
+ {
+  "name": "Oudemanhuispoort Book Market",
+  "type": "market",
+  "neighborhood": "Centrum",
+  "address": "Kalverstraat 31, 1012 NX Amsterdam",
+  "lat": 52.369289,
+  "lng": 4.895994,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "books"
+  ],
+  "why": "Covered secondhand book market in a university passage.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": "Mon-Sat",
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-100"
+ },
+ {
+  "name": "Becker Antiques",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Willemsparkweg 117, 1071 GW Amsterdam",
+  "lat": 52.356514,
+  "lng": 4.873008,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://beckerantiques.com/contact/?y_source=1_MTEyOTk4NjgtNTU5LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-101"
+ },
+ {
+  "name": "F. Stolk Antiek Amsterdam",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Koninginneweg 77, 1075 CJ Amsterdam",
+  "lat": 52.353985,
+  "lng": 4.866336,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-102"
+ },
+ {
+  "name": "Nelis Antiques",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Roelof Hartstraat 30, 1071 VK Amsterdam",
+  "lat": 52.352322,
+  "lng": 4.883919,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-103"
+ },
+ {
+  "name": "Terra Incognita",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Van Baerlestraat 77-HS, 1071 AS Amsterdam",
+  "lat": 52.354511,
+  "lng": 4.881341,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.terraincognitaamsterdam.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-104"
+ },
+ {
+  "name": "Micky Fields",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Saenredamstraat 46, 1072 CH Amsterdam",
+  "lat": 52.355598,
+  "lng": 4.889421,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.mickyfields.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-105"
+ },
+ {
+  "name": "Buitengewoon & Verkoophuis Gerard Dou",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Albert Cuypstraat 217, 1073 BG Amsterdam",
+  "lat": 52.356293,
+  "lng": 4.896181,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-106"
+ },
+ {
+  "name": "The Grand Tour - Robert Schreuder Antiques",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Ceintuurbaan 368, 1073 EL Amsterdam",
+  "lat": 52.35421,
+  "lng": 4.89991,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.robertschreuder.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-107"
+ },
+ {
+  "name": "Van Dijk en Ko",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Pieter Ghijsenlaan 12A, 1506 PV Amsterdam",
+  "lat": 52.429649,
+  "lng": 4.823033,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.vandijkenko.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-108"
+ },
+ {
+  "name": "the Otherist",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Leliegracht 6 H, 1015 DE Amsterdam",
+  "lat": 52.374989,
+  "lng": 4.887533,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.otherist.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-109"
+ },
+ {
+  "name": "Antiquariaat Brinkman",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Singel 319, 1012 Amsterdam",
+  "lat": 52.370209,
+  "lng": 4.888509,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antiquariaatbrinkman.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-110"
+ },
+ {
+  "name": "Anouk Beerents Antieke Spiegels",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Prinsengracht 467, 1016 HP Amsterdam",
+  "lat": 52.370068,
+  "lng": 4.883109,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.anoukbeerents.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-111"
+ },
+ {
+  "name": "Japanese Antique Store",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Prinsengracht 262, 1016 HH Amsterdam",
+  "lat": 52.37141,
+  "lng": 4.882461,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://japaneseantiquestore.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-112"
+ },
+ {
+  "name": "Antiekcentrum Amsterdam",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Elandsgracht 109, 1016 TT Amsterdam",
+  "lat": 52.368851,
+  "lng": 4.878806,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antiekcentrumamsterdam.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-113"
+ },
+ {
+  "name": "Libertine B.v.",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Prinsengracht 715, 1017 JW Amsterdam",
+  "lat": 52.364864,
+  "lng": 4.88526,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-114"
+ },
+ {
+  "name": "Gude and Meis Antieke Klokken",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Nieuwe Spiegelstraat 60, 1017 DH Amsterdam",
+  "lat": 52.363258,
+  "lng": 4.888461,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.gudemeis.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-115"
+ },
+ {
+  "name": "A.a. Knoop",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Prinsengracht 811, 1017 KA Amsterdam",
+  "lat": 52.362839,
+  "lng": 4.888475,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://aaknoop.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-116"
+ },
+ {
+  "name": "Kramer Kunst & Antiek",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Prinsengracht 807, 1017 KA Amsterdam",
+  "lat": 52.362919,
+  "lng": 4.888121,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antique-tileshop.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-117"
+ },
+ {
+  "name": "Salomon Stodel Antiquites",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Spiegelgracht 11, 1017 JP Amsterdam",
+  "lat": 52.362221,
+  "lng": 4.887747,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.salomonstodel.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-118"
+ },
+ {
+  "name": "Holland Antiques Society",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Spiegelgracht 19, 1017 JP Amsterdam",
+  "lat": 52.361954,
+  "lng": 4.887527,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-119"
+ },
+ {
+  "name": "Fine Prints & Maps Hoogkamp",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Spiegelgracht 27, 1017 JP Amsterdam",
+  "lat": 52.361755,
+  "lng": 4.887327,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://fineartprints.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-120"
+ },
+ {
+  "name": "Studio Ambacht",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Weteringstraat 46, 1017 SP Amsterdam",
+  "lat": 52.361092,
+  "lng": 4.888583,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://studio-ambacht.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-121"
+ },
+ {
+  "name": "Ronald Antiek & Brocante",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Vijzelgracht 43, 1017 HP Amsterdam",
+  "lat": 52.360691,
+  "lng": 4.891435,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.ronaldantiek.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-122"
+ },
+ {
+  "name": "Antique Toys Amsterdam",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Kerkstraat 215, 1017 GK Amsterdam",
+  "lat": 52.363155,
+  "lng": 4.89104,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "https://www.antiquetoys.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-123"
+ },
+ {
+  "name": "Zebregs & Roell Netsuke",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Keizersgracht 543, 1017 DP Amsterdam",
+  "lat": 52.364521,
+  "lng": 4.889557,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.zebregsroell.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-124"
+ },
+ {
+  "name": "Droomfabriek De Groot & De Jong",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Nieuwe Spiegelstraat 9B, 1017 DB Amsterdam",
+  "lat": 52.364864,
+  "lng": 4.890155,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.droomfabriekantiek.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-125"
+ },
+ {
+  "name": "Antique & Prints",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Singel 496, 1017 AX Amsterdam",
+  "lat": 52.366825,
+  "lng": 4.890175,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-126"
+ },
+ {
+  "name": "Amstel Antiques",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Amstel 110, 1017 AD Amsterdam",
+  "lat": 52.366947,
+  "lng": 4.89715,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://amstelantiquesrecords.com",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-127"
+ },
+ {
+  "name": "Cine Qua Non Filmposters",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Houtkopersdwarsstraat 6, 1011 AL Amsterdam",
+  "lat": 52.36882,
+  "lng": 4.901986,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.cinequanon.eu/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-128"
+ },
+ {
+  "name": "Gastronomie Nostalgie Amsterdam",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Nieuwezijds Voorburgwal 361, 1012 RM Amsterdam",
+  "lat": 52.369934,
+  "lng": 4.889651,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.gastronomienostalgie.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-129"
+ },
+ {
+  "name": "Les Petites Puces",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Sint Jansstraat 61, 1012 HG Amsterdam",
+  "lat": 52.372856,
+  "lng": 4.896483,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.lespetitespuces.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-130"
+ },
+ {
+  "name": "Amsterdam 700",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Van Slingelandtstraat 24, 1051 CH Amsterdam",
+  "lat": 52.383984,
+  "lng": 4.865543,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.antiekbeurs700.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-131"
+ },
+ {
+  "name": "Affaire d' Eau",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Haarlemmerdijk 148-150, 1013 JJ Amsterdam",
+  "lat": 52.383762,
+  "lng": 4.885459,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.affairedeau.com/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-132"
+ },
+ {
+  "name": "De Colibri",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Tweede Goudsbloemdwarsstraat 3, 1015 JX Amsterdam",
+  "lat": 52.380993,
+  "lng": 4.884039,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.decolibri.nl/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-133"
+ },
+ {
+  "name": "Sourced & Sold",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Eerste Tuindwarsstraat 16, 1015 RV Amsterdam",
+  "lat": 52.377388,
+  "lng": 4.883801,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-134"
+ },
+ {
+  "name": "Posthoorn Amsterdam Antiek Brocante Kunst & Design Beurs",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Haarlemmerstraat 126, 1013 EX Amsterdam",
+  "lat": 52.381126,
+  "lng": 4.890399,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.posthoorn.amsterdam/",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-135"
+ },
+ {
+  "name": "Fragmenta Selecta",
+  "type": "antiques",
+  "neighborhood": "",
+  "address": "Knsm-Laan 412, 1019 LN Amsterdam",
+  "lat": 52.376862,
+  "lng": 4.940936,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "antiques",
+   "map data"
+  ],
+  "why": "Antique and vintage shop from open map data.",
+  "instagram": null,
+  "website": "http://www.fragmentaselecta.nl",
+  "sources": [
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Found in open map data only; not yet confirmed by a guide. Check before going.",
+  "city": "Amsterdam",
+  "id": "ams-136"
  }
 ]
