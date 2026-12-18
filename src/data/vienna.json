@@ -1407,6 +1407,63 @@
   "id": "vie-052"
  },
  {
+  "name": "Retroschatz Kilo Vintage",
+  "type": "thrift",
+  "neighborhood": "Neubau (7th)",
+  "address": "Neubaugasse 69 / Burggasse 69, 1070 Vienna",
+  "lat": 48.204327,
+  "lng": 16.348885,
+  "price": 1,
+  "hours": "Check before going",
+  "tags": [
+   "kilo sale",
+   "priced by weight and category"
+  ],
+  "why": "Kilo vintage store, good for light blouses and thin trousers; across from EPD Market.",
+  "instagram": null,
+  "website": "http://www.retroschatz.com/",
+  "sources": [
+   "Wien Uncovered",
+   "Overture Maps"
+  ],
+  "source_links": [
+   "https://wienuncovered.com/die-besten-vintage-shops-wien/",
+   "https://overturemaps.org"
+  ],
+  "recurring": null,
+  "verify": "Guide says Neubaugasse 69, map data says Burggasse 69 (same corner).",
+  "city": "Vienna",
+  "id": "vie-142"
+ },
+ {
+  "name": "Vivkitsch Second Hand & Concept Store",
+  "type": "vintage",
+  "neighborhood": "Neubau (7th)",
+  "address": "Hermanngasse 19, 1070 Vienna",
+  "lat": 48.202381,
+  "lng": 16.346828,
+  "price": 2,
+  "hours": "Check before going",
+  "tags": [
+   "colorful",
+   "playful",
+   "menswear"
+  ],
+  "why": "Colorful, playful secondhand clothes, shoes and menswear.",
+  "instagram": null,
+  "website": null,
+  "sources": [
+   "Way Things Form"
+  ],
+  "source_links": [
+   "https://waythingsform.com/city-guides/secondhand-vintage-vienna/"
+  ],
+  "recurring": null,
+  "verify": null,
+  "city": "Vienna",
+  "id": "vie-143"
+ },
+ {
   "name": "Dorotheum",
   "type": "estate",
   "neighborhood": "Innere Stadt (1st)",
